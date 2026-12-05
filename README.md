@@ -48,7 +48,6 @@ Each file name starts with the dataset's **DASL download ID**, followed by the *
 | `story_file` | Story file name in `datasets/` |
 | `bytes`, `sha256` | Size and checksum of the data file |
 | `status` | Capture status (`ok`, or a note) |
-| `archived` | Capture date |
 
 ## Loading data
 
