@@ -1,0 +1,41 @@
+City	Cost of Living Index 2017	Cost of Living Index 2009
+"San Francisco, CA, United States"	101.94	100.14
+"New York, NY, United States"	100	100
+"Tel Aviv-Yafo, Israel"	92.09	106.8
+"Sydney, Australia"	91.42	99.5
+"Stockholm, Sweden"	91.21	112.48
+"Paris, France"	89.98	127.82
+"London, United Kingdom"	89.34	106.62
+"Dublin, Ireland"	88.49	126.6
+"Amsterdam, Netherlands"	88.25	108.54
+"Singapore, Singapore"	88.07	74.66
+"Lyon, France"	87.04	105.49
+"Seoul, South Korea"	85.89	102.07
+"Milan, Italy"	84.32	109.37
+"Brussels, Belgium"	82.68	117.53
+"Hong Kong, Hong Kong"	79.24	74.5
+"Vienna, Austria"	75.98	109.5
+"Toronto, Canada"	72.88	80.42
+"Berlin, Germany"	72.32	115.25
+"Montreal, Canada"	70.42	101.8
+"Athens, Greece"	63.17	77.57
+"Amman, Jordan"	62.03	66.43
+"Manama, Bahrain"	60.68	58.01
+"Rio De Janeiro, Brazil"	58.43	70.46
+"Shanghai, China"	55.96	52.59
+"Lisbon, Portugal"	55.94	90.97
+"Santiago, Chile"	55.01	79.86
+"Bangkok, Thailand"	54.15	39.85
+"Riga, Latvia"	52.91	68.8
+"Prague, Czech Republic"	50.87	74.18
+"Budapest, Hungary"	48.64	63.8
+"Johannesburg, South Africa"	48.1	64.74
+"Warsaw, Poland"	46.32	54.95
+"Belgrade, Serbia"	41.52	69.16
+"Banja Luka, Bosnia And Herzegovina"	39.28	49.63
+"Bogota, Colombia"	38.18	58.52
+"Guadalajara, Mexico"	36.49	63.24
+"Delhi, India"	32.66	44.25
+"Kiev, Ukraine"	31.28	36.77
+"Pune, India"	30.52	34.9
+"Dnipropetrovsk, Ukraine"	28.09	34.78

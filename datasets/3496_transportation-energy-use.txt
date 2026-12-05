@@ -1,0 +1,52 @@
+State	Transportation BTU (M)
+Alabama	 99.9 
+Alaska	 232.5 
+Arizona	 69.5 
+Arkansas	 92.4 
+California	 77.4 
+Colorado	 74.8 
+Connecticut	 63.5 
+Delaware	 69.7 
+District of Columbia	 31.0 
+Florida	 74.9 
+Georgia	 81.1 
+Hawaii	 101.9 
+Idaho	 90.3 
+Illinois	 81.6 
+Indiana	 95.6 
+Iowa	 96.4 
+Kansas	 95.9 
+Kentucky	 104.7 
+Louisiana	 148.1 
+Maine	 96.9 
+Maryland	 71.6 
+Massachusetts	 65.8 
+Michigan	 74.5 
+Minnesota	 80.4 
+Mississippi	 129.0 
+Missouri	 90.6 
+Montana	 107.7 
+Nebraska	 106.1 
+Nevada	 73.0 
+New Hampshire	 75.1 
+New Jersey	 95.3 
+New Mexico	 101.7 
+New York	 54.5 
+North Carolina	 69.6 
+North Dakota	 180.1 
+Ohio	 80.7 
+Oklahoma	 122.8 
+Oregon	 74.5 
+Pennsylvania	 69.6 
+Rhode Island	 58.2 
+South Carolina	 94.8 
+South Dakota	 116.7 
+Tennessee	 93.1 
+Texas	 114.9 
+Utah	 83.1 
+Vermont	 78.4 
+Virginia	 83.2 
+Washington	 87.0 
+West Virginia	 98.1 
+Wisconsin	 75.7 
+Wyoming	 193.1 

@@ -1,0 +1,18 @@
+Product	Number OK	Number Failed
+5GB Scroll Whl	784	234
+10GB Scroll Whl	212	58
+10GB Touch Whl	270	54
+20GB Touch Whl	339	58
+10GB Dock Cntr	160	25
+15GB Dock Cntr	342	92
+30GB Dock Cntr	244	77
+20GB Dock Cntr	397	68
+40GB Dock Cntr	338	84
+20GB Click Whl	512	129
+40GB Click Whl	289	123
+40GB Photo	181	35
+60GB Photo	272	29
+with Color 20GB	142	10
+with Color 60GB	82	10
+30GB Video	135	6
+60GB Video	183	6

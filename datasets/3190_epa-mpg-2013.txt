@@ -1,0 +1,77 @@
+Vehicle Name	City	Highway
+2013 Toyota Prius1.8 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	51	48
+2013 Ford C-MAX Hybrid FWD2.0 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	47	47
+2013 Ford Fusion Hybrid FWD2.0 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	47	47
+2013 Toyota Camry Hybrid LE2.5 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	43	39
+2013 Honda Insight1.3 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	41	44
+2013 Honda Insight1.3 L, 4 cyl, Auto(AV-S7), Regular Gasoline	41	44
+2013 Toyota Camry Hybrid XLE2.5 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	40	38
+2013 Hyundai Elantra1.8 L, 4 cyl, Automatic 6-spd, Regular Gasoline	28	38
+2013 Hyundai Elantra1.8 L, 4 cyl, Manual 6-spd, Regular Gasoline	28	38
+2013 Hyundai Elantra Blue1.8 L, 4 cyl, Automatic 6-spd, Regular Gasoline	28	38
+2013 Nissan Altima2.5 L, 4 cyl, Auto(AV-S6), Regular Gasoline	27	38
+2013 Honda Accord2.4 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	27	36
+2014 Mazda 62.5 L, 4 cyl, Automatic (S6), Regular Gasoline	26	38
+2013 Honda Accord2.4 L, 4 cyl, Auto(AV-S7), Regular Gasoline	26	35
+2013 Chevrolet Malibu eAssist2.4 L, 4 cyl, Automatic (S6), Regular Gasoline	25	37
+2013 Ford Fusion FWD1.6 L, 4 cyl, Manual 6-spd, Regular Gasoline	25	37
+2014 Mazda 62.5 L, 4 cyl, Manual 6-spd, Regular Gasoline	25	37
+2013 Buick LaCrosse eAssist2.4 L, 4 cyl, Automatic (S6), Regular Gasoline	25	36
+2013 Buick Regal eAssist2.4 L, 4 cyl, Automatic (S6), Regular Gasoline	25	36
+2013 Toyota Camry2.5 L, 4 cyl, Automatic (S6), Regular Gasoline	25	35
+2013 Ford Fusion FWD1.6 L, 4 cyl, Automatic (S6), Regular Gasoline	24	37
+2013 Hyundai Sonata2.4 L, 4 cyl, Automatic 6-spd, Regular Gasoline	24	35
+2013 Hyundai Sonata2.4 L, 4 cyl, Manual 6-spd, Regular Gasoline	24	35
+2013 Kia Optima2.4 L, 4 cyl, Automatic 6-spd, Regular Gasoline	24	35
+2013 Kia Optima2.4 L, 4 cyl, Manual 6-spd, Regular Gasoline	24	35
+2013 Honda Accord2.4 L, 4 cyl, Manual 6-spd, Regular Gasoline	24	34
+2013 Subaru Legacy AWD2.5 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	24	32
+2013 Ford Fusion FWD1.6 L, 4 cyl, Automatic (S6), Regular Gasoline	23	36
+2013 Suzuki Kizashi2.4 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	23	30
+2013 Suzuki Kizashi S AWD2.4 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	23	30
+2013 Chevrolet Malibu2.5 L, 4 cyl, Automatic (S6), Regular Gasoline	22	34
+2013 Ford Fusion FWD2.5 L, 4 cyl, Automatic (S6), Regular Gasoline	22	34
+2013 Hyundai Sonata2.0 L, 4 cyl, Automatic 6-spd, Regular Gasoline	22	34
+2013 Kia Optima2.0 L, 4 cyl, Automatic 6-spd, Regular Gasoline	22	34
+2013 Ford Fusion FWD2.0 L, 4 cyl, Automatic (S6), Regular Gasoline	22	33
+2013 Volkswagen Passat2.5 L, 5 cyl, Manual 5-spd, Regular Gasoline	22	32
+2013 Ford Fusion AWD2.0 L, 4 cyl, Automatic (S6), Regular Gasoline	22	31
+2013 Nissan Altima3.5 L, 6 cyl, Auto(AV-S6), Regular Gasoline	22	31
+2013 Volkswagen CC2.0 L, 4 cyl, Automatic (AM-S6), Premium Gasoline	22	31
+2013 Volkswagen Passat2.5 L, 5 cyl, Automatic (S6), Regular Gasoline	22	31
+2013 Suzuki Kizashi AWD2.4 L, 4 cyl, Automatic (variable gear ratios), Regular Gasoline	22	29
+2013 Honda Accord3.5 L, 6 cyl, Automatic 6-spd, Regular Gasoline	21	34
+2013 Honda Accord3.5 L, 6 cyl, Automatic (S6), Regular Gasoline	21	32
+2013 Volkswagen CC2.0 L, 4 cyl, Manual 6-spd, Premium Gasoline	21	32
+2013 Suzuki Kizashi S2.4 L, 4 cyl, Manual 6-spd, Regular Gasoline	21	31
+2013 Toyota Camry3.5 L, 6 cyl, Automatic (S6), Regular Gasoline	21	31
+2013 Chevrolet Malibu2.0 L, 4 cyl, Automatic (S6), Regular Gasoline	21	30
+2013 Mazda 62.5 L, 4 cyl, Automatic (S5), Regular Gasoline	21	30
+2013 Mazda 62.5 L, 4 cyl, Manual 6-spd, Regular Gasoline	21	30
+2013 Chrysler 2002.4 L, 4 cyl, Automatic 4-spd, Regular Gasoline	21	29
+2013 Dodge Avenger2.4 L, 4 cyl, Automatic 4-spd, Regular Gasoline	21	29
+2013 Subaru Legacy AWD2.5 L, 4 cyl, Manual 6-spd, Regular Gasoline	21	28
+2013 Buick Regal2.0 L, 4 cyl, Manual 6-spd, Regular Gasoline or E85	20	32
+2013 Chrysler 2002.4 L, 4 cyl, Automatic 6-spd, Regular Gasoline	20	31
+2013 Dodge Avenger2.4 L, 4 cyl, Automatic 6-spd, Regular Gasoline	20	31
+2013 Suzuki Kizashi2.4 L, 4 cyl, Manual 6-spd, Regular Gasoline	20	29
+2013 Volkswagen Passat3.6 L, 6 cyl, Auto(AM-S6), Premium Gasoline	20	28
+2013 Buick Regal2.4 L, 4 cyl, Automatic (S6), Regular Gasoline or E85	19	31
+2013 Buick Regal2.4 L, 4 cyl, Automatic (S6), Regular Gasoline	19	31
+2013 Chrysler 2003.6 L, 6 cyl, Automatic 6-spd, Regular Gasoline or E85	19	29
+2013 Dodge Avenger3.6 L, 6 cyl, Automatic 6-spd, Regular Gasoline or E85	19	29
+2013 Buick Regal2.0 L, 4 cyl, Manual 6-spd, Regular Gasoline	19	27
+2013 Buick Regal2.0 L, 4 cyl, Automatic (S6), Regular Gasoline	19	27
+2013 Nissan Maxima3.5 L, 6 cyl, Auto(AV-S6), Premium Gasoline	19	26
+2013 Chevrolet Impala3.6 L, 6 cyl, Automatic 6-spd, Regular Gasoline or E85	18	30
+2013 Buick Regal2.0 L, 4 cyl, Automatic (S6), Regular Gasoline or E85	18	29
+2013 Buick Regal2.0 L, 4 cyl, Automatic (S6), Regular Gasoline or E85	18	29
+2013 Chevrolet Impala3.6 L, 6 cyl, Automatic 6-spd, Regular Gasoline	18	29
+2013 Honda Accord3.5 L, 6 cyl, Manual 6-spd, Regular Gasoline	18	28
+2013 Mazda 63.7 L, 6 cyl, Automatic (S6), Regular Gasoline	18	27
+2013 Subaru Legacy AWD3.6 L, 6 cyl, Automatic (S5), Regular Gasoline	18	25
+2013 Buick LaCrosse3.6 L, 6 cyl, Automatic (S6), Regular Gasoline	17	27
+2013 Buick LaCrosse3.6 L, 6 cyl, Automatic (S6), Regular Gasoline or E85	17	27
+2013 Volkswagen CC3.6 L, 6 cyl, Automatic (S6), Premium Gasoline	17	27
+2013 Buick LaCrosse AWD3.6 L, 6 cyl, Automatic (S6), Regular Gasoline or E85	17	25
+2013 Volkswagen CC 4motion3.6 L, 6 cyl, Automatic (S6), Premium Gasoline	17	25

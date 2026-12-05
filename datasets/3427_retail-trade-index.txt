@@ -1,0 +1,44 @@
+Country or area	2007	2008	2009	2010
+Australia	109.5	111.7	115.1	116.3
+Austria	102.5	101.8	103.8	106
+Belarus	134.8	160.7	165.8	NA
+Belgium	103.7	104.9	105.3	104.7
+Bulgaria	134.1	145.8	135.1	125.5
+Canada	111.1	114.9	113.7	119.7
+China, Macao SAR	NA	100	110.3	134.5
+Colombia	116.3	117.2	116.5	123.6
+Cyprus	115.5	122.3	117.2	118.5
+Czech Republic	117	121.9	120	118.7
+Denmark	103.1	99.9	95.7	94
+Estonia	130.7	124.8	102.2	101.5
+Finland	110.1	111.8	108.7	111.6
+France	106.8	108.2	108.1	112.2
+Germany	99.1	98.9	96.1	97.3
+Greece	111.2	112.7	99.8	93.8
+Hungary	102.9	100.9	95.9	93.6
+Iceland	116.4	105.8	81.6	78.2
+Ireland	115.8	113.5	106.5	106.5
+Italy	101	98.1	96.9	97.3
+Japan	99.7	98.6	97.7	100.8
+Korea, Republic of	109.4	110.6	113.6	121.2
+Latvia	139	128.7	94.3	91.7
+Lithuania	121.9	126	99.4	92.3
+Luxembourg	108.5	110.9	113	123.2
+Malta	104.3	103.4	101.2	104.3
+Mexico	105.1	106.3	101.8	104.3
+Netherlands	107.3	107.3	102.6	101.5
+New Zealand	108.4	104.6	101.5	103.6
+Norway	112.4	114.4	115.1	116.8
+Poland	124.3	130.6	134.7	142.9
+Portugal	101.4	101.4	99.6	99.4
+Republic of Moldova	111.5	126	121.8	143.6
+Romania	144.1	173.6	156.6	147.5
+Russian Federation	132.4	150.4	142.9	152.1
+Slovakia	114.2	125	111.9	109.4
+Slovenia	109.2	122.5	109.2	108.8
+South Africa	119.2	119.5	115.1	121
+Spain	105	99.2	94	91.5
+Sweden	107.1	108.3	108.8	111.5
+Switzerland	107.7	111	111.5	114.4
+United Kingdom	108.1	109.2	111.2	112
+United States	102.1	97	89.6	94.2

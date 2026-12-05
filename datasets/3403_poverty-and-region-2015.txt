@@ -1,0 +1,5 @@
+Region	Below	Above
+Northeast	55779	6891
+Midwest	67030	7849
+South	119955	18305
+West	75690	10079

@@ -1,0 +1,97 @@
+Country	Expenditure on health public (% of GDP)	Internet Users Per 100 People (2004)	Expected Years of Schooling (of children) (years)
+Afghanistan	0.9	0.097	8.1
+Albania	2.6	2.4203878	11.4
+Algeria	3.2	4.63447509	13.6
+Angola	2.4	0.46481462	10.2
+Argentina	4.4	16.0366841	16.1
+Armenia	1.8	4.89900857	12.2
+Australia	5.9	63.02	19.6
+Austria	8.5	54.3702479	15.3
+Azerbaijan	1.2	8.21	11.7
+Bahamas	3.6	22	12.6
+Bahrain	3.6	21.4586805	13.3
+Bangladesh	1.2	0.19903633	8.1
+Barbados	5.2	49.8	16.3
+Belarus	4.4	16	14.7
+Belgium	8	53.5284819	16.4
+Belize	3.3	5.6348357	12.5
+Benin	2	1.18254097	9.4
+Bosnia and Herzegovina	6.8	15.4689716	13.4
+Botswana	6	3.30488925	11.8
+Brazil	4.2	19.0736723	14.2
+Bulgaria	3.7	18.1486842	14
+Burkina Faso	3.4	0.40029529	6.4
+Burundi	4.4	0.34906046	11.3
+Cambodia	2.1	0.30043664	10.5
+Cameroon	1.5	0.97607542	10.9
+Canada	8	65.8500155	15.1
+Cape Verde	3.1	5.31883207	12.7
+Chad	1.1	0.36092011	7.4
+Chile	3.8	28.1779101	14.7
+China	2.7	7.32521697	11.7
+Colombia	5.5	9.1186903	13.6
+Costa Rica	7.4	20.7923067	13.7
+Croatia	6.6	30.9832676	14.1
+Cuba	9.7	8.40798476	16.2
+Cyprus	2.5	33.83	14.9
+Denmark	9.7	80.8664632	16.8
+Djibouti	4.7	0.78131718	5.1
+Ecuador	3	4.83444264	13.7
+Egypt	1.7	5.15066623	12.1
+El Salvador	4.3	3.2	12
+Equatorial Guinea	3.4	0.84393029	7.9
+Eritrea	1.3	1.16102567	4.6
+Estonia	4.7	53.1668409	15.8
+Ethiopia	2.6	0.15533452	8.7
+Fiji	3.4	7.41294349	13.9
+Finland	6.7	72.3608539	16.9
+France	9.3	37.8355608	16.1
+Gabon	1.8	2.9790698	13
+Georgia	2.4	4.06738606	13.2
+Germany	9	64.7363407	16.4
+Ghana	3.1	1.7167977	10.7
+Greece	6.1	21.5856793	16.3
+Guinea	0.6	0.50881933	8.8
+Guinea-Bissau	0.9	1.8081422	9.5
+Haiti	1.5	5.40126191	7.6
+Honduras	4.4	5.6	11.4
+Hungary	5.1	27.7489117	15.3
+Iceland	7.6	84.1470844	18.3
+India	1.2	1.97613649	10.7
+Ireland	6.4	37.1300804	18.3
+Israel	4.6	21.6409437	15.7
+Italy	7.4	33.2905508	16.2
+Jamaica	2.6	10.1015769	13.1
+Japan	7.8	61.680143	15.3
+Jordan	5.4	11.483241	12.7
+Kuwait	2.1	22.927112	14.2
+Latvia	4.1	38.6869248	14.8
+Lebanon	2.8	9	13.9
+Lesotho	8.5	2.17552434	9.6
+Liberia	3.9	0.03101119	10.5
+Libya	2.7	3.53283816	16.2
+Lithuania	5.2	31.1979027	15.7
+Luxembourg	6.6	64.84354	13.5
+Mexico	3.1	14.1	13.7
+Morocco	2	11.6079348	10.4
+Netherlands	9.4	68.2814351	16.9
+New Zealand	8.4	61.720982	19.7
+Nicaragua	4.9	2.32066461	10.8
+Norway	8	77.6077065	17.5
+Pakistan	0.8	6.16432099	7.3
+Paraguay	2.1	3.45243843	12.1
+Peru	2.7	14.1	13.2
+Philippines	1.3	5.24362845	11.7
+Poland	5.4	32.5239613	15.2
+Portugal	7.5	31.7929608	16
+Saudi Arabia	2.7	10.234533	14.3
+Singapore	1.4	61.9026558	14.4
+South Africa	3.9	8.52656707	13.1
+Spain	6.9	44.0516506	16.4
+Sweden	7.8	83.7448032	16
+Switzerland	6.8	67.5394843	15.7
+Thailand	2.9	10.6773033	12.3
+Tunisia	3.4	8.427157	14.5
+Turkey	5.1	14.58	12.9
+United Kingdom	8.1	65.6362164	16.4
+United States	9.5	65.0364426	16.8

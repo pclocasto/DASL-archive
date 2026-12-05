@@ -1,0 +1,73 @@
+Object	Star	Star type	Flux	Period (days)	Distance (ly)	Refs/Notes
+Earth	Sun	G2V	1	365.25	0	Only planet known to support life.
+(reported for reference)						
+Venus	Sun	G2V	1.911	224.7	0.0000042	[5]
+(reported for reference)						
+Mars	Sun	G2V	0.431	686.98	0.0000058	[6]
+(reported for reference)						
+82 G. Eridani d	82 G. Eridani	G8V		647.6	19.7	[7]
+Gliese 12 b	Gliese 12	M4V	1.6	12.7	40	[8]
+Gliese 163 c	Gliese 163	M3V	1.25	25.6	49	[1]
+Gliese 180 c	Gliese 180	M2V	0.78	24.3	39	Not confirmed[1][9]
+Gliese 180 d	Gliese 180	M2V	0.26	106.3	39	[1]
+Gliese 229 Ac	Gliese 229A	M1V	0.44	121.9	18.8	
+Gliese 357 d	Gliese 357	M2V	0.38	55.7	31	
+Gliese 433 d	Gliese 433	M2V	1.06	36.1	29.6	[1]
+Gliese 514 b	Gliese 514	M1V	0.28	140.4	25	Highly eccentric[10]
+Gliese 555 b	Gliese 555	M4V	0.5	36.2	20.4	Probably a mini-Neptuneor an ocean planet[12]
+Gliese 625 b	Gliese 625	M2V		14.628	21.1	Only in HZ if very optimistic models used[13][14][15]
+Gliese 667 Cc	Gliese 667C	M1V	0.88	28.1	23.62	[16][1]
+Gliese 1002 b	Gliese 1002	M5V	0.67	10.3	15.8	[17]
+Gliese 1002 c	Gliese 1002	M5V	0.26	21.2	15.8	[17][18]
+GJ 1061 c	GJ 1061	M5V	1.45	6.7	12	
+GJ 1061 d	GJ 1061	M5V	0.69	13	12	
+GJ 3293 d	GJ 3293	M2V	0.59	48.1	66	[1]
+HD 40307 g	HD 40307	K2V	0.67	197.8	42	Not confirmed[1][19]
+HD 216520 c	HD 216520	K0V	1.28	154.4	64	[1]
+HIP 38594 b	HIP 38594	M0V	1.34	60.7	58	[1]
+K2-9b	K2-9	M2V	1.45	18.4	270	[1][20]
+K2-72e	K2-72	M?V	1.3	24.2	217	[21]
+K2-332b	K2-332	M?V	1.17	17.7	402	[1]
+K2-288Bb	K2-288 B	M3V	0.44	31.4	214	[22]
+Kepler-22b	Kepler-22	G5V	1.1	289.9	635	[1][23]
+Kepler-62e	Kepler-62	K2V	1.15	122.4	981	[1][24]
+Kepler-62f	Kepler-62	K2V	0.41	267.3	981	[1][25]
+Kepler-155c	Kepler-155	M0V	1.05	52.7	957	[1]
+Kepler-174d	Kepler-174	K3V	0.59	247.4	1254	[1]
+Kepler-186f	Kepler-186	M1V	0.29	129.9	579	[1]
+Kepler-283c	Kepler-283	K5V	0.89	92.7	1526	[1]
+Kepler-296e	Kepler-296	K7V	1.41	34.1	737	[1][26][27]
+Kepler-296f	Kepler-296	K7V	0.44	63.3	737	[1][28]
+Kepler-442b	Kepler-442	K5V	0.7	112.3	1193	[1]
+Kepler-440b	Kepler-440	K6V	1.44	101.1	981	[1]
+Kepler-443b	Kepler-443	K3V	0.89	177.7	2615	[1]
+Kepler-452b	Kepler-452	G2V	1.11	384.8	1799	Not confirmed[1][29][30][31][32]
+Kepler-705b	Kepler-705	M?V	0.77	56.1	903	
+Kepler-1229b	Kepler-1229	M?V	0.32	86.8	865	[1]
+Kepler-1410b	Kepler-1410	K?V	1.07	60.9	1196	
+Kepler-1540b	Kepler-1540	K?V	0.78	125.4	799	
+Kepler-1544 b	Kepler-1544	K2V	0.84	168.8	1092	[1]
+Kepler-1606b	Kepler-1606	G?V	1.64	196.4	2710	[33]
+Kepler-1649c	Kepler-1649	M5V	0.75	19.5	301	[34]
+Kepler-1652b	Kepler-1652	M?V	0.84	38.1	822	
+Kepler-1653b	Kepler-1653	K?V	1.04	140.3	2461	
+Kepler-1701b	Kepler-1701	K?V	1.42	169.1	1904	[1][35]
+L 98-59 f	L 98-59	M3V	&gt;1	23.15	34.6	Not confirmed[36]
+LHS 1140 b	LHS 1140	M4V	0.43	24.7	49	Likely ocean world or dense mini-Neptune[37]
+LP 890-9 c	LP 890-9	M6V	0.91	8.46	105	[38]
+Luyten b	Luyten's Star	M3V	1.06	18.65	12.3	[39]
+Proxima Centauri b	Proxima Centauri	M5V	0.7	11.186	4.25	Affected by solar flare, possibly affected by high radiation[41]
+Ross 128 b	Ross 128	M4V	1.48	9.87	11	[42]
+Ross 508 b	Ross 508	M4V	1.32	10.8	37	[43]
+Teegarden's Star b	Teegarden's Star	M7V	1.15	4.91	12.5	Radius is estimated[44][45]
+Teegarden's Star c	Teegarden's Star	M7V	0.37	11.4	12.5	[44]
+TOI-700 d	TOI-700	M2V	0.87	37.4	101	
+TOI-700 e	TOI-700	M2V	1.27	27.8	101	[47]
+TOI-715 b	TOI-715	M4V	0.67	19.29	137	[48]  [49]
+TOI-2257 b	TOI-2257	M3V	0.57	35.2	188	Highly eccentric[1][50]
+TRAPPIST-1d	TRAPPIST-1	M8V	1.12	4.05	41	Confirmed to be rocky[51][52]
+TRAPPIST-1e	TRAPPIST-1	M8V	0.65	6.1	41	Confirmed to be rocky[51][52]
+TRAPPIST-1f	TRAPPIST-1	M8V	0.37	9.2	41	Confirmed to be rocky[51][52]
+TRAPPIST-1g	TRAPPIST-1	M8V	0.25	12.4	41	Confirmed to be rocky[51][52]
+Wolf 1069 b	Wolf 1069	M5V	0.65	15.6	31.2	[53]
+Wolf 1061c	Wolf 1061	M3V	1.3	17.9	13.8	[1]

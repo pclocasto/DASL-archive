@@ -1,0 +1,70 @@
+Company	Job growth (current)	Job growth (2 years ago)
+Accenture	0.09	-0.07
+Adobe	0.11	-0.04
+Aflac	-0.04	-0.03
+Alston & Bird	0.03	0.07
+American Express	0.04	-0.1
+American Fidelity Assurance	0	-0.01
+Atlantic Health	-0.02	0.02
+Baker Donelson	0.03	-0.01
+Balfour Beatty Construction	-0.02	-0.12
+Baptist Health South Florida	0.1	0.11
+Bingham McCutchen	-0.07	-0.07
+Booz Allen Hamilton	0.07	0.13
+Boston Consulting Group	0.1	0.03
+Bright Horizons Family Solutions	0.05	0
+Build-A-Bear Workshop	0	-0.14
+Camden Property Trust	-0.02	-0.06
+CarMax	0.16	-0.16
+Chesapeake Energy	0.23	0.2
+CHG Healthcare Services	0.17	-0.12
+Children's Healthcare of Atlanta	-0.01	0.13
+Cisco	0.07	0
+Deloitte	0.07	0.01
+Devon Energy	-0.06	0.04
+DPR Construction	0.18	-0.02
+DreamWorks Animation	0.08	0.13
+Edward Jones	0.01	0.08
+EOG Resources	0.13	-0.04
+Ernst & Young	0.06	-0.04
+FactSet Research Systems	0.22	0.09
+Four Seasons Hotels & Resorts	0.06	-0.09
+Genentech	0.01	0.02
+General Mills	0.01	-0.02
+Intel	0.04	0
+Intuit	0.09	-0.07
+JM Family Enterprises	-0.01	-0.18
+KPMG	0.05	-0.07
+Marriott International	0.03	-0.1
+Mattel	-0.04	-0.09
+Mayo Clinic	0.03	0
+Men's Wearhouse	0.02	-0.09
+Mercedes-Benz USA	0.02	0
+Meridian Health	0.27	0.12
+Methodist Hospital	0.08	0.06
+Microsoft	-0.04	0.02
+National Instruments	0.07	0.02
+NetApp	0.3	0
+Nordstrom	0.06	-0.08
+Nugget Market	0.08	-0.16
+NuStar Energy	0.06	0.04
+OhioHealth	0.04	0.03
+PCL Construction	-0.05	-0.1
+Perkins Coie	0.07	-0.03
+Plante Moran	0.01	0.01
+PricewaterhouseCoopers	0.09	0.01
+Publix Super Markets	0.01	0.02
+Qualcomm	0.06	0.03
+Quicken Loans	0.2	0
+QuikTrip	0.03	0.05
+Recreational Equipment (REI)	0.12	-0.06
+Robert W. Baird	0.05	0.06
+SAS Institute	0.08	0.02
+Scottrade	0.09	0.22
+Scripps Health	0.02	0.15
+Southern Ohio Medical Center	0.18	0.08
+Starbucks	0.03	-0.27
+TDIndustries	0.09	0.07
+Wegmans Food Markets	0.05	0
+Whole Foods Market	0.06	-0.09
+Zappos	0.70	-0.21

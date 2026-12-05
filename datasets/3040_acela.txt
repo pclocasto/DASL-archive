@@ -1,0 +1,16001 @@
+Offer	Miles Travelled
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	0
+Coupon	105
+Coupon	120
+Coupon	120
+Coupon	135
+Coupon	135
+Coupon	135
+Coupon	135
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	150
+Coupon	165
+Coupon	165
+Coupon	165
+Coupon	165
+Coupon	165
+Coupon	165
+Coupon	165
+Coupon	165
+Coupon	165
+Coupon	165
+Coupon	180
+Coupon	180
+Coupon	180
+Coupon	180
+Coupon	180
+Coupon	180
+Coupon	180
+Coupon	195
+Coupon	195
+Coupon	210
+Coupon	210
+Coupon	210
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	225
+Coupon	240
+Coupon	240
+Coupon	240
+Coupon	255
+Coupon	255
+Coupon	255
+Coupon	255
+Coupon	255
+Coupon	255
+Coupon	255
+Coupon	255
+Coupon	255
+Coupon	270
+Coupon	285
+Coupon	285
+Coupon	285
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	300
+Coupon	315
+Coupon	315
+Coupon	315
+Coupon	330
+Coupon	330
+Coupon	330
+Coupon	330
+Coupon	360
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	375
+Coupon	390
+Coupon	390
+Coupon	390
+Coupon	420
+Coupon	420
+Coupon	435
+Coupon	435
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	450
+Coupon	465
+Coupon	525
+Coupon	525
+Coupon	525
+Coupon	540
+Coupon	600
+Coupon	615
+Coupon	615
+Coupon	615
+Coupon	675
+Coupon	765
+Coupon	825
+Coupon	825
+Coupon	825
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	0
+Card	90
+Card	90
+Card	90
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	120
+Card	135
+Card	135
+Card	150
+Card	165
+Card	165
+Card	165
+Card	180
+Card	180
+Card	180
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	195
+Card	210
+Card	210
+Card	210
+Card	210
+Card	210
+Card	225
+Card	225
+Card	225
+Card	225
+Card	232.5
+Card	240
+Card	255
+Card	255
+Card	255
+Card	255
+Card	255
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	270
+Card	285
+Card	285
+Card	285
+Card	285
+Card	285
+Card	285
+Card	300
+Card	300
+Card	300
+Card	300
+Card	300
+Card	315
+Card	315
+Card	315
+Card	330
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	345
+Card	360
+Card	375
+Card	390
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	420
+Card	435
+Card	495
+Card	495
+Card	495
+Card	495
+Card	495
+Card	495
+Card	510
+Card	570
+Card	795
+Card	795
+Card	795
+Card	795
+Card	795
+Card	795
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	0
+Movie	60
+Movie	60
+Movie	75
+Movie	90
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	105
+Movie	120
+Movie	120
+Movie	120
+Movie	120
+Movie	120
+Movie	135
+Movie	135
+Movie	135
+Movie	135
+Movie	135
+Movie	135
+Movie	150
+Movie	150
+Movie	150
+Movie	150
+Movie	150
+Movie	165
+Movie	165
+Movie	165
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	180
+Movie	195
+Movie	195
+Movie	195
+Movie	195
+Movie	195
+Movie	195
+Movie	195
+Movie	195
+Movie	210
+Movie	210
+Movie	210
+Movie	210
+Movie	210
+Movie	210
+Movie	210
+Movie	210
+Movie	210
+Movie	210
+Movie	225
+Movie	225
+Movie	225
+Movie	240
+Movie	240
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	255
+Movie	270
+Movie	270
+Movie	285
+Movie	285
+Movie	285
+Movie	300
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	330
+Movie	345
+Movie	345
+Movie	345
+Movie	345
+Movie	345
+Movie	345
+Movie	360
+Movie	360
+Movie	375
+Movie	375
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	405
+Movie	420
+Movie	480
+Movie	600
+Movie	630
+Movie	630
+Movie	675
+Movie	705
+Movie	720
+Movie	735
+Movie	735
+Movie	780
+Movie	780
+Movie	780
+Movie	780
+Movie	780
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	0
+No Offer	15
+No Offer	30
+No Offer	45
+No Offer	45
+No Offer	45
+No Offer	45
+No Offer	60
+No Offer	60
+No Offer	60
+No Offer	60
+No Offer	60
+No Offer	60
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	75
+No Offer	90
+No Offer	90
+No Offer	90
+No Offer	105
+No Offer	105
+No Offer	105
+No Offer	105
+No Offer	120
+No Offer	120
+No Offer	120
+No Offer	120
+No Offer	120
+No Offer	135
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	150
+No Offer	165
+No Offer	165
+No Offer	165
+No Offer	165
+No Offer	165
+No Offer	165
+No Offer	165
+No Offer	165
+No Offer	180
+No Offer	180
+No Offer	180
+No Offer	180
+No Offer	180
+No Offer	180
+No Offer	195
+No Offer	210
+No Offer	210
+No Offer	210
+No Offer	210
+No Offer	210
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	225
+No Offer	240
+No Offer	240
+No Offer	240
+No Offer	240
+No Offer	255
+No Offer	255
+No Offer	255
+No Offer	270
+No Offer	270
+No Offer	270
+No Offer	285
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	300
+No Offer	315
+No Offer	315
+No Offer	315
+No Offer	315
+No Offer	330
+No Offer	330
+No Offer	345
+No Offer	360
+No Offer	375
+No Offer	375
+No Offer	375
+No Offer	375
+No Offer	375
+No Offer	375
+No Offer	375
+No Offer	375
+No Offer	375
+No Offer	420
+No Offer	450
+No Offer	450
+No Offer	600
+No Offer	750
+No Offer	750
+No Offer	750
+No Offer	750
+No Offer	750

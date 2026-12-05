@@ -1,0 +1,49 @@
+Industry	Output_per_employee	Unit_labor_cost
+Couriers and messengers	62.829	140.991
+Beverage and tobacco product manufacturing	73.244	146.371
+Apparel manufacturing	84.018	127.037
+Postal service	86.23	124.614
+Leather and allied product manufacturing	86.626	116.752
+Chemical manufacturing	90.707	127.7
+Fabricated metal product manufacturing	92.31	124.829
+Nonmetallic mineral product manufacturing	92.864	127.756
+Utilities	94.372	133.831
+"Electrical equipment, appliance, and component manufacturing"	96.681	120.227
+Plastics and rubber products manufacturing	96.825	122.581
+Food manufacturing	97.86	121.957
+Miscellaneous manufacturing	98.17	111.407
+Food services and drinking places	98.928	128.138
+Machinery manufacturing	98.931	119.426
+Gasoline stations	100.327	113.42
+Textile product mills	101.672	125.945
+Food and beverage stores	101.675	110.494
+Computer and electronic product manufacturing	102.78	117.416
+Mining (except oil and gas)	102.9	115.275
+"Merchant wholesalers, nondurable goods"	103.465	119.713
+Furniture and related product manufacturing	105.306	112.994
+Health and personal care stores	106.718	110.054
+Paper manufacturing	107.457	115.204
+Truck transportation	108.227	109.881
+Miscellaneous store retailers	108.659	106.539
+Printing and related support activities	109.138	98.875
+Building material and garden equipment and supplies dealers	109.487	100.897
+Wood product manufacturing	109.938	108.473
+Warehousing and storage	109.964	99.576
+Wholesale electronic markets and agents and brokers	110.01	116.696
+Air transportation	111.919	136.202
+General merchandise stores	112.164	104.554
+Motor vehicle and parts dealers	112.415	106.655
+Transportation equipment manufacturing	113.85	110.026
+Textile mills	114.881	100.981
+Accommodation	116.172	105.924
+"Merchant wholesalers, durable goods"	116.271	105.805
+Primary metal manufacturing	116.432	105.866
+Petroleum and coal products manufacturing	118.891	108.016
+"Sporting goods, hobby, book, and music stores"	122.851	90.946
+Clothing and clothing accessories stores	123.824	92.689
+Publishing industries (except internet)	132.388	118.398
+Oil and gas extraction	135.946	85.617
+Furniture and home furnishings stores	140.651	82.928
+Broadcasting (except internet)	162.844	96.893
+Nonstore retailers	185.854	86.08
+Electronics and appliance stores	200.277	60.804

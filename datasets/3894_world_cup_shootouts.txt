@@ -1,0 +1,276 @@
+game_ID	year	stage	penalty_round	kick_in_round	team	penalty_scored
+1	1982	Semi-finals	1	2	West Germany	True
+1	1982	Semi-finals	1	1	France	True
+1	1982	Semi-finals	2	2	West Germany	True
+1	1982	Semi-finals	2	1	France	True
+1	1982	Semi-finals	3	2	West Germany	False
+1	1982	Semi-finals	3	1	France	True
+1	1982	Semi-finals	4	2	West Germany	True
+1	1982	Semi-finals	4	1	France	False
+1	1982	Semi-finals	5	2	West Germany	True
+1	1982	Semi-finals	5	1	France	True
+2	1986	Quarter-finals	1	2	France	True
+2	1986	Quarter-finals	1	1	Brazil	False
+2	1986	Quarter-finals	2	2	France	True
+2	1986	Quarter-finals	2	1	Brazil	True
+2	1986	Quarter-finals	3	2	France	True
+2	1986	Quarter-finals	3	1	Brazil	True
+2	1986	Quarter-finals	4	2	France	False
+2	1986	Quarter-finals	4	1	Brazil	True
+2	1986	Quarter-finals	5	2	France	True
+2	1986	Quarter-finals	5	1	Brazil	False
+3	1986	Quarter-finals	1	1	West Germany	True
+3	1986	Quarter-finals	1	2	Mexico	True
+3	1986	Quarter-finals	2	1	West Germany	True
+3	1986	Quarter-finals	2	2	Mexico	False
+3	1986	Quarter-finals	3	1	West Germany	True
+3	1986	Quarter-finals	3	2	Mexico	False
+3	1986	Quarter-finals	4	1	West Germany	True
+4	1986	Quarter-finals	1	2	Belgium	True
+4	1986	Quarter-finals	1	1	Spain	True
+4	1986	Quarter-finals	2	2	Belgium	True
+4	1986	Quarter-finals	2	1	Spain	False
+4	1986	Quarter-finals	3	2	Belgium	True
+4	1986	Quarter-finals	3	1	Spain	True
+4	1986	Quarter-finals	4	2	Belgium	True
+4	1986	Quarter-finals	4	1	Spain	True
+4	1986	Quarter-finals	5	2	Belgium	True
+4	1986	Quarter-finals	5	1	Spain	True
+5	1990	Second round	1	2	Republic of Ireland	True
+5	1990	Second round	1	1	Romania	True
+5	1990	Second round	2	2	Republic of Ireland	True
+5	1990	Second round	2	1	Romania	True
+5	1990	Second round	3	2	Republic of Ireland	True
+5	1990	Second round	3	1	Romania	True
+5	1990	Second round	4	2	Republic of Ireland	True
+5	1990	Second round	4	1	Romania	True
+5	1990	Second round	5	2	Republic of Ireland	True
+5	1990	Second round	5	1	Romania	False
+6	1990	Quarter-finals	1	1	Argentina	True
+6	1990	Quarter-finals	1	2	Yugoslavia	False
+6	1990	Quarter-finals	2	1	Argentina	True
+6	1990	Quarter-finals	2	2	Yugoslavia	True
+6	1990	Quarter-finals	3	1	Argentina	False
+6	1990	Quarter-finals	3	2	Yugoslavia	True
+6	1990	Quarter-finals	4	1	Argentina	False
+6	1990	Quarter-finals	4	2	Yugoslavia	False
+6	1990	Quarter-finals	5	1	Argentina	True
+6	1990	Quarter-finals	5	2	Yugoslavia	False
+7	1990	Quarter-finals	1	2	Argentina	True
+7	1990	Quarter-finals	1	1	Italy	True
+7	1990	Quarter-finals	2	2	Argentina	True
+7	1990	Quarter-finals	2	1	Italy	True
+7	1990	Quarter-finals	3	2	Argentina	True
+7	1990	Quarter-finals	3	1	Italy	True
+7	1990	Quarter-finals	4	2	Argentina	True
+7	1990	Quarter-finals	4	1	Italy	False
+7	1990	Quarter-finals	5	1	Italy	False
+8	1990	Quarter-finals	1	2	West Germany	True
+8	1990	Quarter-finals	1	1	England	True
+8	1990	Quarter-finals	2	2	West Germany	True
+8	1990	Quarter-finals	2	1	England	True
+8	1990	Quarter-finals	3	2	West Germany	True
+8	1990	Quarter-finals	3	1	England	True
+8	1990	Quarter-finals	4	2	West Germany	True
+8	1990	Quarter-finals	4	1	England	False
+8	1990	Quarter-finals	5	1	England	False
+9	1994	Second round	1	2	Bulgaria	False
+9	1994	Second round	1	1	Mexico	False
+9	1994	Second round	2	2	Bulgaria	True
+9	1994	Second round	2	1	Mexico	False
+9	1994	Second round	3	2	Bulgaria	True
+9	1994	Second round	3	1	Mexico	False
+9	1994	Second round	4	2	Bulgaria	True
+9	1994	Second round	4	1	Mexico	True
+10	1994	Quarter-finals	1	1	Sweden	False
+10	1994	Quarter-finals	1	2	Romania	True
+10	1994	Quarter-finals	2	1	Sweden	True
+10	1994	Quarter-finals	2	2	Romania	True
+10	1994	Quarter-finals	3	1	Sweden	True
+10	1994	Quarter-finals	3	2	Romania	True
+10	1994	Quarter-finals	4	1	Sweden	True
+10	1994	Quarter-finals	4	2	Romania	False
+10	1994	Quarter-finals	5	1	Sweden	True
+10	1994	Quarter-finals	5	2	Romania	True
+11	1994	Final	1	2	Brazil	False
+11	1994	Final	1	1	Italy	False
+11	1994	Final	2	2	Brazil	True
+11	1994	Final	2	1	Italy	True
+11	1994	Final	3	2	Brazil	True
+11	1994	Final	3	1	Italy	True
+11	1994	Final	4	2	Brazil	True
+11	1994	Final	4	1	Italy	False
+11	1994	Final	5	1	Italy	False
+12	1998	Second round	1	1	Argentina	True
+12	1998	Second round	1	2	England	True
+12	1998	Second round	2	1	Argentina	False
+12	1998	Second round	2	2	England	False
+12	1998	Second round	3	1	Argentina	True
+12	1998	Second round	3	2	England	True
+12	1998	Second round	4	1	Argentina	True
+12	1998	Second round	4	2	England	True
+12	1998	Second round	5	1	Argentina	True
+12	1998	Second round	5	2	England	False
+13	1998	Quarter-finals	1	1	France	True
+13	1998	Quarter-finals	1	2	Italy	True
+13	1998	Quarter-finals	2	1	France	False
+13	1998	Quarter-finals	2	2	Italy	False
+13	1998	Quarter-finals	3	1	France	True
+13	1998	Quarter-finals	3	2	Italy	True
+13	1998	Quarter-finals	4	1	France	True
+13	1998	Quarter-finals	4	2	Italy	True
+13	1998	Quarter-finals	5	1	France	True
+13	1998	Quarter-finals	5	2	Italy	False
+14	1998	Semi-finals	1	1	Brazil	True
+14	1998	Semi-finals	1	2	Netherlands	True
+14	1998	Semi-finals	2	1	Brazil	True
+14	1998	Semi-finals	2	2	Netherlands	True
+14	1998	Semi-finals	3	1	Brazil	True
+14	1998	Semi-finals	3	2	Netherlands	False
+14	1998	Semi-finals	4	1	Brazil	True
+14	1998	Semi-finals	4	2	Netherlands	False
+15	2002	Second round	1	2	Spain	True
+15	2002	Second round	1	1	Republic of Ireland	True
+15	2002	Second round	2	2	Spain	True
+15	2002	Second round	2	1	Republic of Ireland	False
+15	2002	Second round	3	2	Spain	False
+15	2002	Second round	3	1	Republic of Ireland	False
+15	2002	Second round	4	2	Spain	False
+15	2002	Second round	4	1	Republic of Ireland	False
+15	2002	Second round	5	2	Spain	True
+15	2002	Second round	5	1	Republic of Ireland	True
+16	2002	Quarter-finals	1	1	South Korea	True
+16	2002	Quarter-finals	1	2	Spain	True
+16	2002	Quarter-finals	2	1	South Korea	True
+16	2002	Quarter-finals	2	2	Spain	True
+16	2002	Quarter-finals	3	1	South Korea	True
+16	2002	Quarter-finals	3	2	Spain	True
+16	2002	Quarter-finals	4	1	South Korea	True
+16	2002	Quarter-finals	4	2	Spain	False
+16	2002	Quarter-finals	5	1	South Korea	True
+17	2006	Second round	1	1	Ukraine	False
+17	2006	Second round	1	2	Switzerland	False
+17	2006	Second round	2	1	Ukraine	True
+17	2006	Second round	2	2	Switzerland	False
+17	2006	Second round	3	1	Ukraine	True
+17	2006	Second round	3	2	Switzerland	False
+17	2006	Second round	4	1	Ukraine	True
+18	2006	Quarter-finals	1	1	Germany	True
+18	2006	Quarter-finals	1	2	Argentina	True
+18	2006	Quarter-finals	2	1	Germany	True
+18	2006	Quarter-finals	2	2	Argentina	False
+18	2006	Quarter-finals	3	1	Germany	True
+18	2006	Quarter-finals	3	2	Argentina	True
+18	2006	Quarter-finals	4	1	Germany	True
+18	2006	Quarter-finals	4	2	Argentina	False
+19	2006	Quarter-finals	1	1	Portugal	True
+19	2006	Quarter-finals	1	2	England	False
+19	2006	Quarter-finals	2	1	Portugal	False
+19	2006	Quarter-finals	2	2	England	True
+19	2006	Quarter-finals	3	1	Portugal	False
+19	2006	Quarter-finals	3	2	England	False
+19	2006	Quarter-finals	4	1	Portugal	True
+19	2006	Quarter-finals	4	2	England	False
+19	2006	Quarter-finals	5	1	Portugal	True
+20	2006	Final	1	1	Italy	True
+20	2006	Final	1	2	France	True
+20	2006	Final	2	1	Italy	True
+20	2006	Final	2	2	France	False
+20	2006	Final	3	1	Italy	True
+20	2006	Final	3	2	France	True
+20	2006	Final	4	1	Italy	True
+20	2006	Final	4	2	France	True
+20	2006	Final	5	1	Italy	True
+21	2010	Second round	1	1	Paraguay	True
+21	2010	Second round	1	2	Japan	True
+21	2010	Second round	2	1	Paraguay	True
+21	2010	Second round	2	2	Japan	True
+21	2010	Second round	3	1	Paraguay	True
+21	2010	Second round	3	2	Japan	False
+21	2010	Second round	4	1	Paraguay	True
+21	2010	Second round	4	2	Japan	True
+21	2010	Second round	5	1	Paraguay	True
+22	2010	Quarter-finals	1	1	Uruguay	True
+22	2010	Quarter-finals	1	2	Ghana	True
+22	2010	Quarter-finals	2	1	Uruguay	True
+22	2010	Quarter-finals	2	2	Ghana	True
+22	2010	Quarter-finals	3	1	Uruguay	True
+22	2010	Quarter-finals	3	2	Ghana	False
+22	2010	Quarter-finals	4	1	Uruguay	False
+22	2010	Quarter-finals	4	2	Ghana	False
+22	2010	Quarter-finals	5	1	Uruguay	True
+23	2014	Second round	1	1	Brazil	True
+23	2014	Second round	1	2	Chile	False
+23	2014	Second round	2	1	Brazil	False
+23	2014	Second round	2	2	Chile	False
+23	2014	Second round	3	1	Brazil	True
+23	2014	Second round	3	2	Chile	True
+23	2014	Second round	4	1	Brazil	False
+23	2014	Second round	4	2	Chile	True
+23	2014	Second round	5	1	Brazil	True
+23	2014	Second round	5	2	Chile	False
+24	2014	Second round	1	1	Costa Rica	True
+24	2014	Second round	1	2	Greece	True
+24	2014	Second round	2	1	Costa Rica	True
+24	2014	Second round	2	2	Greece	True
+24	2014	Second round	3	1	Costa Rica	True
+24	2014	Second round	3	2	Greece	True
+24	2014	Second round	4	1	Costa Rica	True
+24	2014	Second round	4	2	Greece	False
+24	2014	Second round	5	1	Costa Rica	True
+25	2014	Quarter-finals	1	2	Netherlands	True
+25	2014	Quarter-finals	1	1	Costa Rica	True
+25	2014	Quarter-finals	2	2	Netherlands	True
+25	2014	Quarter-finals	2	1	Costa Rica	False
+25	2014	Quarter-finals	3	2	Netherlands	True
+25	2014	Quarter-finals	3	1	Costa Rica	True
+25	2014	Quarter-finals	4	2	Netherlands	True
+25	2014	Quarter-finals	4	1	Costa Rica	True
+25	2014	Quarter-finals	5	1	Costa Rica	False
+26	2014	Semi-finals	1	2	Argentina	True
+26	2014	Semi-finals	1	1	Netherlands	False
+26	2014	Semi-finals	2	2	Argentina	True
+26	2014	Semi-finals	2	1	Netherlands	True
+26	2014	Semi-finals	3	2	Argentina	True
+26	2014	Semi-finals	3	1	Netherlands	False
+26	2014	Semi-finals	4	2	Argentina	True
+26	2014	Semi-finals	4	1	Netherlands	True
+27	2018	Second round	1	2	Russia	True
+27	2018	Second round	1	1	Spain	True
+27	2018	Second round	2	2	Russia	True
+27	2018	Second round	2	1	Spain	True
+27	2018	Second round	3	2	Russia	True
+27	2018	Second round	3	1	Spain	False
+27	2018	Second round	4	2	Russia	True
+27	2018	Second round	4	1	Spain	True
+27	2018	Second round	5	1	Spain	False
+28	2018	Second round	1	2	Croatia	False
+28	2018	Second round	1	1	Denmark	False
+28	2018	Second round	2	2	Croatia	True
+28	2018	Second round	2	1	Denmark	True
+28	2018	Second round	3	2	Croatia	True
+28	2018	Second round	3	1	Denmark	True
+28	2018	Second round	4	2	Croatia	False
+28	2018	Second round	4	1	Denmark	False
+28	2018	Second round	5	2	Croatia	True
+28	2018	Second round	5	1	Denmark	False
+29	2018	Second round	1	2	England	True
+29	2018	Second round	1	1	Colombia	True
+29	2018	Second round	2	2	England	True
+29	2018	Second round	2	1	Colombia	True
+29	2018	Second round	3	2	England	False
+29	2018	Second round	3	1	Colombia	True
+29	2018	Second round	4	2	England	True
+29	2018	Second round	4	1	Colombia	False
+29	2018	Second round	5	2	England	True
+29	2018	Second round	5	1	Colombia	False
+30	2018	Quarter-finals	1	2	Croatia	True
+30	2018	Quarter-finals	1	1	Russia	False
+30	2018	Quarter-finals	2	2	Croatia	False
+30	2018	Quarter-finals	2	1	Russia	True
+30	2018	Quarter-finals	3	2	Croatia	True
+30	2018	Quarter-finals	3	1	Russia	False
+30	2018	Quarter-finals	4	2	Croatia	True
+30	2018	Quarter-finals	4	1	Russia	True
+30	2018	Quarter-finals	5	2	Croatia	True
+30	2018	Quarter-finals	5	1	Russia	True

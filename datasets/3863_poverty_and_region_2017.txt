@@ -1,0 +1,5 @@
+Region	Total People (M)	Below Poverty (M)
+Northeast	55962	6347
+Midwest	67341	7571
+South	122260	16474
+West	76976	9172

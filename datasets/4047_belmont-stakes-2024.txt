@@ -1,0 +1,124 @@
+year	Horse	wt	time	time(sec)	speed	Direction	owner	trainer	Jockey	Length	20 century
+2024	Dornoch	126	2:01.64	1.64	0.60975610	Clockwise	West Paces Racing LLC, R. A. Hill Stable, Belmar Racing and Breeding, LLC, Two E	Danny Gargan	Luis Saez	1.5	1
+2023	Arcangelo	126	2:29.23	29.23	0.03421143	Clockwise	Blue Rose Farm	Jena Antonucci	Javier Castellano	1.625	1
+2022	Mo Donegal	126	2:28.28	28.28	0.03536068	Clockwise	Donegal Racing and Repole Stable	Todd A. Pletcher	Irad Ortiz, Jr.	1.625	1
+2021	Essential Quality	126	2:27.11	27.11	0.03688676	Clockwise	Godolphin, LLC	Brad H. Cox	Luis Saez	1.625	1
+2020	Tiz the Law	126	1:46.53	26.53	0.03769318	Clockwise	Sackatoga Stable	Barclay Tagg	Manuel Franco	1.625	1
+2019	Sir Winston	126	2:28.30	28.30	0.03533569	Clockwise	Tracy Farmer	Mark Casse	Joel Rosario	1.625	1
+2018	Justify *	126	2:28.18	28.18	0.03548616	Clockwise	China Horse Club International Ltd., WinStar Farm, Starlight Racing, Head of Plains Partners LLC	Bob Baffert	Mike Smith	1.625	1
+2017	Tapwrit	126	2:30.02	30.02	0.03331113	Clockwise	Bridlewood Farm, Eclipse Thoroughbred Partners and LaPenta, Robert V.	Todd A. Pletcher	Jose L. Ortiz	1.625	1
+2016	Creator	126	2.28.51	28.51	0.03507541	Clockwise	WinStar Farm LL and Flay, Bobby	Steve M. Asmussen	Irad Ortiz, Jr.	1.625	1
+2015	American Pharoah *	126	2:26.65	26.65	0.03752345	Clockwise	Zayat Stables, LLC	Bob Baffert	Victor Espinoza	1.625	1
+2014	Tonalist	126	2:28.52	28.52	0.03506311	Clockwise	Robert S. Evans	Christophe Clement	Joel Rosario	1.625	1
+2013	Palace Malice	126	2:30.70	30.70	0.03257329	Clockwise	Dogwood Stable	Todd Pletcher	Mike Smith	1.625	1
+2012	Union Rags	126	2:30.42	30.42	0.03287311	Clockwise	Chadds Ford Stable	Michael Matz	John Velazquez	1.625	1
+2011	Ruler On Ice	126	2:30.88	30.88	0.03238342	Clockwise	George and Lori Hall	Kelly Breen	Jose Valdivia, Jr.	1.625	1
+2010	Drosselmeyer	126	2:31.57	31.57	0.03167564	Clockwise	Winstar Farm LLC	William I. Mott	Mike Smith	1.625	1
+2009	Summer Bird	126	2:27.54	27.54	0.03631082	Clockwise	Kalarikkal &amp; Vilasini Jayaraman	Tim Ice	Kent Desormeaux	1.625	1
+2008	Da' Tara	126	2:29.65	29.65	0.03372681	Clockwise	Robert V. LaPenta	Nicholas Zito	Alan Garcia	1.5	1
+2007	Rags to Riches (f)	121	2:28.74	28.74	0.03479471	Clockwise	Michael Tabor &amp; Derrick Smith	Todd Pletcher	John Velazquez	1.5	1
+2006	Jazil	126	2:27.86	27.86	0.03589375	Clockwise	Shadwell Stable	Kiaran P. McLaughlin	Fernando Jara	1.5	1
+2005	Afleet Alex	126	2:28 3/5	28.6	0.03496503	Clockwise	Cash is King LLC	Timothy Ritchey	Jeremy Rose	1.5	1
+2004	Birdstone	126	2:27 2/5	27.4	0.03649635	Clockwise	Marylou Whitney Stables	Nicholas Zito	Edgar Prado	1.5	1
+2003	Empire Maker	126	2:28 1/5	28.2	0.03546099	Clockwise	Juddmonte Farms, Inc.	Robert Frankel	Jerry Bailey	1.5	1
+2002	Sarava	126	2:29 3/5	29.6	0.03378378	Clockwise	New Phoenix Stable	Kenneth McPeek	Edgar Prado	1.5	1
+2001	Point Given	126	2:26 2/5	26.4	0.03787879	Clockwise	The Thoroughbred Corporation	Bob Baffert	Gary Stevens	1.5	1
+2000	Commendable	126	2:31	31	0.03225806	Clockwise	Bob &amp; Beverly Lewis	D. Wayne Lukas	Pat Day	1.5	1
+1999	Lemon Drop Kid	126	2:27 4/5	27.8	0.03597122	Clockwise	Jeanne G. Vance	Flint S. Schulhofer	Jose Santos	1.5	1
+1998	Victory Gallop	126	2:29	29	0.03448276	Clockwise	Prestonwood Farm Inc.	W. Elliott Walden	Gary Stevens	1.5	1
+1997	Touch Gold	126	2:28 4/5	28.8	0.03472222	Clockwise	Frank Stronach	David Hofmans	Chris McCarron	1.5	1
+1996	Editor's Note	126	2:28 4/5	28.8	0.03472222	Clockwise	Overbrook Farm	D. Wayne Lukas	Rene Douglas	1.5	1
+1995	Thunder Gulch	126	2:32	32	0.03125000	Clockwise	Michael Tabor	D. Wayne Lukas	Gary Stevens	1.5	1
+1994	Tabasco Cat	126	2:26 4/5	26.8	0.03731343	Clockwise	Reynolds &amp; Overbrook	D. Wayne Lukas	Pat Day	1.5	1
+1993	Colonial Affair	126	2:29 4/5	29.8	0.03355705	Clockwise	Centennial Farms	Flint S. Schulhofer	Julie Krone	1.5	1
+1992	A.P. Indy	126	2:26	26	0.03846154	Clockwise	Tomonori Tsurumaki	Neil Drysdale	Eddie Delahoussaye	1.25	1
+1991	Hansel	126	2:28	28	0.03571429	Clockwise	Lazy Lane Farm	Frank L. Brothers	Jerry Bailey	1.25	1
+1990	Go And Go	126	2:27 1/5	27.2	0.03676471	Clockwise	Moyglare Stud Farm	Dermont K. Weld	Michael J. Kinane	1.25	1
+1989	Easy Goer	126	2:26	26	0.03846154	Clockwise	Ogden Phipps	Claude R. McGaughey III	Pat Day	1.125	1
+1988	Risen Star	126	2:26 2/5	26.4	0.03787879	Clockwise	Louie Roussel III	Louie Roussel III	Eddie Delahoussaye	1.125	1
+1987	Bet Twice	126	2:28 1/5	28.2	0.03546099	Clockwise	Blanche P. Levy	Warren Croll	Craig Perret	1.25	1
+1986	Danzig Connection	126	2:29 4/5	29.8	0.03355705	Clockwise	Henryk deKwiatowski	Woody C. Stephens	Chris McCarron	1.375	1
+1985	Creme Fraiche	126	2:27	27	0.03703704	Clockwise	Brushwood Stables	Woody C. Stephens	Eddie Maple	1.375	1
+1984	Swale	126	2:27 1/5	27.2	0.03676471	Clockwise	Claiborne Farm	Woody C. Stephens	Laffit Pincay Jr.	1.375	1
+1983	Caveat	126	2:27 4/5	27.8	0.03597122	Clockwise	August Belmont	Woody C. Stephens	Laffit Pincay Jr.	1.375	1
+1982	Conquistador Cielo	126	2:28 1/5	28.2	0.03546099	Clockwise	Henryk deKwiatkowski	Woody C. Stephens	Laffit Pincay Jr.	1.375	1
+1981	Summing	126	2:29	29	0.03448276	Clockwise	Charles T. Wilson Jr.	Luis Barrera	George Martens	1.375	1
+1980	Temperence Hill	126	2:29 4/5	29.8	0.03355705	Clockwise	Loblolly Stable	Joseph B. Cantey	Eddie Maple	1.375	1
+1979	Coastal	126	2:28 3/5	28.6	0.03496503	Clockwise	William Haggin Perry	David A. Whiteley	Ruben Hernandez	1.375	1
+1978	Affirmed *	126	2:26 4/5	26.8	0.03731343	Clockwise	Harbor View Farm	Lazaro S. Barrera	Steve Cauthen	1.25	1
+1977	Seattle Slew *	126	2:29 3/5	29.6	0.03378378	Clockwise	Karen Taylor	William Turner Jr.	Jean Cruguet	1.25	1
+1976	Bold Forbes	126	2:29	29	0.03448276	Clockwise	E. Rodriguez Tizol	Lazaro S. Barrera	Angel Cordero Jr.	1.375	1
+1975	Avatar	126	2:28 l/5	28.2	0.03546099	Clockwise	Arthur Seeligson Jr.	Arthur T. Doyle	William Shoemaker	1.375	1
+1974	Little Current	126	2:29 1/5	29.2	0.03424658	Clockwise	Darby Dan Farm	Lou Rondinello	Miguel A. Rivera	1.375	1
+1973	Secretariat *	126	2:24	24	0.04166667	Clockwise	Meadow Stable	Lucien Laurin	Ron Turcotte	1.375	1
+1972	Riva Ridge	126	2:28	28	0.03571429	Clockwise	Meadow Stable	Lucien Laurin	Ron Turcotte	1.375	1
+1971	Pass Catcher	126	2:30 2/5	30.4	0.03289474	Clockwise	October House Farm	Edward Yowell	Walter Blum	1.375	1
+1970	High Echelon	126	2:34	34	0.02941176	Clockwise	Mrs. Ethel D. Jacobs	John W. Jacobs	John L. Rotz	1.375	1
+1969	Arts And Letters	126	2:28 4/5	28.8	0.03472222	Clockwise	Rokeby Stable	Elliott Burch	Braulio Baeza	1.375	1
+1968	Stage Door Johnny	126	2:27 1/5	27.2	0.03676471	Clockwise	Greentree Stable	John M. Gaver	Heliodoro Gustines	1.375	1
+1967	Damascus	126	2:28 4/5	28.8	0.03472222	Clockwise	Mrs. Edith W. Bancroft	Frank Y. Whiteley Jr.	William Shoemaker	1.375	1
+1966	Amberoid	126	2:29 3/5	29.6	0.03378378	Clockwise	Reginald N. Webster	Lucien Laurin	William Boland	1.375	1
+1965	Hail To All	126	2:28 2/5	28.4	0.03521127	Clockwise	Mrs. Ben Cohen	Edward Yowell	John Sellers	1.375	1
+1964	Quadrangle	126	2:28 2/5	28.4	0.03521127	Clockwise	Rokeby Stable	E. Burch	M. Ycaza	1.375	1
+1963	Chateaugay	126	2:30 1/5	30.2	0.03311258	counter-clockwise	Darby Dan Farm	J. Conway	B. Baeza	1.375	1
+1962	Jaipur	126	2:28 4/5	28.8	0.03472222	counter-clockwise	George D. Widener	W. Mulholland	W. Shoemaker	1.375	1
+1961	Sherluck	126	2:29 1/5	29.2	0.03424658	counter-clockwise	Jacob Sher	H. Young	B. Baeza	1.375	1
+1960	Celtic Ash	126	2:29 3/5	29.6	0.03378378	counter-clockwise	Green Dunes Farm	T. Barry	W. Hartack	1.375	1
+1959	Sword Dancer	126	2:28 2/5	28.4	0.03521127	counter-clockwise	Brookmeade Stable	E. Burch	W. Shoemaker	1.375	1
+1958	Cavan	126	2:30 1/5	30.2	0.03311258	counter-clockwise	Joseph E. O'Connell	T. Barry	P. Anderson	1.5	1
+1957	Gallant Man	126	2:26 3/5	26.6	0.03759398	counter-clockwise	Ralph Lowe	J. A. Nerud	W. Shoemaker	1.5	1
+1956	Needles	126	2:29 4/5	29.8	0.03355705	counter-clockwise	D &amp; H Stable	H. Fontaine	D. Erb	1.5	1
+1955	Nashua	126	2:29	29	0.03448276	counter-clockwise	Belair Stud	J. Fitzsimmons	E. Arcaro	1.5	1
+1954	High Gun	126	2:30 4/5	30.8	0.03246753	counter-clockwise	King Ranch	M. Hirsch	E. Guerin	1.5	1
+1953	Native Dancer	126	2:28 3/5	28.6	0.03496503	counter-clockwise	Alfred G. Vanderbilt	W. Winfrey	E. Guerin	1.5	1
+1952	One Count	126	2:30 1/5	30.2	0.03311258	counter-clockwise	Mrs. Walter Jeffords	O. White	E. Arcaro	1.5	1
+1951	Counterpoint	126	2:29	29	0.03448276	counter-clockwise	C. V. Whitney	S. Veitch	D. Gorman	1.5	1
+1950	Middleground	126	2:28 3/5	28.6	0.03496503	counter-clockwise	King Ranch	M. Hirsch	W. Boland	1.5	1
+1949	Capot	126	2:30 1/5	30.2	0.03311258	counter-clockwise	Greentree Stable	J. Gaver	T. Atkinson	1.5	1
+1948	Citation *	126	2:28 1/5	28.2	0.03546099	counter-clockwise	Calumet Farm	H. Jones	Eddie Arcaro	1.5	1
+1947	Phalanx	126	2:29 2/5	29.4	0.03401361	counter-clockwise	C. V. Whitney	S. Veitch	R. Donoso	1.5	1
+1946	Assault *	126	2:30 4/5	30.8	0.03246753	counter-clockwise	King Ranch	M. Hirsch	W. Mehrtens	1.5	1
+1945	Pavot	126	2:30 1/5	30.2	0.03311258	counter-clockwise	Walter M. Jeffords	O. White	E. Arcaro	1.5	1
+1944	Bounding Home	126	2:32 1/5	32.2	0.03105590	counter-clockwise	William Ziegler Jr.	M. Brady	G. L. Smith	1.5	1
+1943	Count Fleet *	126	2:28 1/5	28.2	0.03546099	counter-clockwise	Mrs. John D. Hertz	G. Cameron	J. Longden	1.5	1
+1942	Shut Out	126	2:29 1/5	29.2	0.03424658	counter-clockwise	Greentree Stable	J. Gaver	E. Arcaro	1.5	1
+1941	Whirlaway *	126	2:31	31	0.03225806	counter-clockwise	Calumet Farm	B. Jones	Eddie Arcaro	1.5	1
+1940	Bimelech	126	2:29 3/5	29.6	0.03378378	counter-clockwise	E. R. Bradley	W. Hurley	F. A. Smith	1.5	1
+1939	Johnstown	126	2:29 3/5	29.6	0.03378378	counter-clockwise	Belair Stud	J. Fitzsimmons	J. Stout	1.5	1
+1938	Pasteurized	126	2:29 2/5	29.4	0.03401361	counter-clockwise	Mrs. Plunkett Stewart	G. Odom	J. Stout	1.5	1
+1937	War Admiral *	126	2:28 3/5	28.6	0.03496503	counter-clockwise	Glen Riddle Farm	G. Conway	C. Kurtsinger	1.5	1
+1936	Granville	126	2:30	30	0.03333333	counter-clockwise	Belair Stud	J. Fitzsimmons	J. Stout	1.5	1
+1935	Omaha *	126	2:30 3/5	30.6	0.03267974	counter-clockwise	Belair Stud	J. Fitzsimmons	W. Saunders	1.5	1
+1934	Peace Chance	126	2:29 1/5	29.2	0.03424658	counter-clockwise	J. E. Widener	P. Coyne	W. D. Wright	1.5	1
+1933	Hurryoff	126	2:32 3/5	32.6	0.03067485	counter-clockwise	J. E. Widener	H. McDaniel	M. Garner	1.5	1
+1932	Faireno	126	2:32 4/5	32.8	0.03048780	counter-clockwise	Belair Stud	J. Fitzsimmons	T. Malley	1.5	1
+1931	Twenty Grand	126	2:29 3/5	29.6	0.03378378	counter-clockwise	Greentree Stable	J. Rowe Jr.	C. Kurtsinger	1.5	1
+1930	Gallant Fox *	126	2:31 3/5	31.6	0.03164557	counter-clockwise	Belair Stud	J. Fitzsimmons	E. Sande	1.5	1
+1929	Blue Larkspur	126	2:32 4/5	32.8	0.03048780	counter-clockwise	E. R. Bradley	T. G. Hastings	M. Garner	1.5	1
+1928	Vito	126	2:33 1/5	33.2	0.03012048	counter-clockwise	A. H. Cosden	M. Hirsch	C. Kummer	1.5	1
+1927	Chance Shot	126	2:32 2/5	32.4	0.03086420	counter-clockwise	J. E. Widener	P. Coyne	E. Sande	1.5	1
+1926	Crusader	126	2:32 1/5	32.2	0.03105590	counter-clockwise	Glen Riddle Farm	G. Conway	A. Johnson	1.5	1
+1925	American Flag	126	2:16 4/5	16.8	0.05952381	counter-clockwise	Glen Riddle Farm	G. R. Tompkins	A. Johnson	1.5	1
+1924	Mad Play	126	2:18 4/5	18.8	0.05319149	counter-clockwise	Rancocas Stable	S. Hildreth	E. Sande	1.5	1
+1923	Zev	126	2:19	19	0.05263158	counter-clockwise	Rancocas Stable	S. Hildreth	E. Sande	1.5	1
+1922	Pillory	126	2:18 4/5	18.8	0.05319149	counter-clockwise	R. T. Wilson Jr.	T. J. Healey	C. H. Miller	1.5	1
+1921	Grey Lag	126	2:116 4/5	11.6	0.08620690	counter-clockwise	Rancocas Stable	S. Hildreth	E. Sande	1.5	1
+1920	Man o' War	126	2:14 1/5	14.2	0.07042254	counter-clockwise	Glen Riddle Farm	L. Feustel	C. Kummer	1.5	1
+1919	Sir Barton *	126	2:17 2/5	17.4	0.05747126	counter-clockwise	J. K. L. Ross	H. G. Bedwell	J. Loftus	1.5	1
+1918	Johren	126	2:20 2/5	20.4	0.04901961	counter-clockwise	H. P. Whitney	A. Simons	F. Robinson	1.5	1
+1917	Hourless	126	2:17 4/5	17.8	0.05617978	counter-clockwise	August Belmont	S. Hildreth	J. Butwell	1.5	1
+1916	Friar Rock	126	2:22	22	0.04545455	counter-clockwise	August Belmont	S. Hildreth	E. Haynes	1.5	1
+1915	The Finn	126	2:18 2/5	18.4	0.05434783	counter-clockwise	H. C. Hallenbeck	E. W. Heffner	G. Byrne	1.5	1
+1914	Luke McLuke	126	2:20	20	0.05000000	counter-clockwise	John W. Schorr	J. F. Schorr	M. Buxton	1.5	1
+1913	Prince Eugene	109	2:18	18	0.05555556	counter-clockwise	H. P. Whitney	J. Rowe Sr.	R. Troxler	1.5	1
+1910	Sweep	126	2:22	22	0.04545455	counter-clockwise	James R Keene	J. Rowe Sr.	J. Butwell	1.5	1
+1909	Joe Madden	126	2:21 3/5	21.6	0.04629630	counter-clockwise	Sam Hildreth	S. Hildreth	E. Dugan	1.5	1
+1908	Colin	126	-	NA	NA	counter-clockwise	James R. Keene	J. Rowe Sr.	J. Notter	1.5	1
+1907	Peter Pan	126	-	NA	NA	counter-clockwise	James R. Keene	J. Rowe Sr.	G. Mountain	1.5	1
+1906	Burgomaster	126	2:20	20.0	0.05000000	counter-clockwise	H. P. Whitney	J. W. Rogers	L. Lyne	1.5	1
+1905	Tanya (f)	12l	2:08	8.0	0.12500000	counter-clockwise	H. P. Whitney	J. W. Rogers	E. Hildebrand	1.5	1
+1904	Delhi	126	2:06 3/5	06.6	0.15151515	counter-clockwise	J. R. Keene	J. Rowe Sr.	G. Odom	1.5	1
+1903	Africander	126	2:23 1/5	23.2	0.04310345	counter-clockwise	Hampton Stable	R. O. Miller	J. Bullman	1.5	1
+1902	Masterman	126	2:22 1/2	22.5	0.04444444	counter-clockwise	August Belmont	J. J. Hyland	J. Bullman	1.5	1
+1901	Commando	126	2:211	21.1	0.04739336	counter-clockwise	J. R. Keene	J. Rowe Sr.	H. Spencer	1.5	1
+1900	Ildrim	126	2:2l 1/2	21.5	0.04651163	counter-clockwise	H. E. Leigh	H. E. Leigh	N. Turner	1.5	1

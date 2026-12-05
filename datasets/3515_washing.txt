@@ -1,0 +1,17 @@
+Temp	Cycle	Score
+Cold-cold	Med long	3.7
+Warm-hot	Med long	6.5
+Cold-warm	Med long	4.9
+Hot-hot	Med long	6.5
+Cold-cold	Long	4.6 
+Warm-hot	Long	8.3 
+Cold-warm	Long	4.7 
+Hot-hot	Long	9.1 
+Cold-cold	Short	3.4 
+Warm-hot	Short	5.6 
+Cold-warm	Short	3.8 
+Hot-hot	Short	7.1 
+Cold-cold	Med short	3.1
+Warm-hot	Med short	6.3
+Cold-warm	Med short	5
+Hot-hot	Med short	6.1

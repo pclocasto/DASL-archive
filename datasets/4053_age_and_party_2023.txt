@@ -1,0 +1,5 @@
+Age	Lean Republican	Lean democrat
+18-29	142	395
+30-49	283	334
+50-64	374	334
+65+	394	334

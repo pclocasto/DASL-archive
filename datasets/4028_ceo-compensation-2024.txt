@@ -1,0 +1,491 @@
+Ticker	Company	Median worker pay	Pay Ratio	Compensation ($M)
+ROST	Ross Stores, Inc.	8618	2100	18.0978
+KO	Coca Cola Co.	13752	1799	24.739848
+CHTR	Charter Communications, Inc.	54476	1635	89.06826
+APTV	Aptiv PLC	11647	1545	17.994615
+ACN	Accenture PLC	20670	1526	31.54242
+TJX	Tjx Companies Inc.	14857	1496	22.226072
+CMG	Chipotle Mexican Grill Inc.	16595	1354	22.46963
+ALGN	Align Technology Inc.	22781	1271	28.954651
+ON	ON Semiconductor Corp.	141397	1268	179.2914
+MCD	Mcdonalds Corp.	15802	1212	19.152024
+YUM	Yum Brands Inc.	17628	1205	21.24174
+BBWI	Bath &amp; Body Works, Inc.	9834	1189	11.692626
+JBL	Jabil Inc.	8804	1163	10.239052
+SBUX	Starbucks Corp.	14209	1028	14.606852
+WMT	Walmart Inc.	27642	976	26.978592
+NKE	Nike, Inc.	33646	975	32.80485
+ULTA	Ulta Beauty, Inc.	13193	960	12.66528
+WDC	Western Digital Corp.	11519	958	11.035202
+RCL	Royal Caribbean Cruises Ltd.	18073	953	17.223569
+STX	Seagate Technology Holdings PLC	12065	948	11.43762
+LULU	Lululemon Athletica Inc.	19518	845	16.49271
+LYV	Live Nation Entertainment, Inc.	28207	831	23.440017
+CCL	Carnival Corp.	16789	822	13.800558
+PANW	Palo Alto Networks Inc.	206035	735	151.43572
+TGT	Target Corp.	26696	719	19.194424
+AZO	Autozone Inc.	26669	705	18.801645
+AXP	American Express Co.	52680	677	35.66436
+AAPL	Apple Inc.	94118	672	63.247296
+BG	Bunge Global SA	85513	655	56.011015
+FICO	Fair Isaac Corp.	101674	653	66.393122
+PEP	Pepsico Inc.	52356	648	33.926688
+APH	Amphenol Corp.	16944	646	10.945824
+EL	Estee Lauder Companies Inc.	33819	645	21.813255
+MDLZ	Mondelez International, Inc.	33093	635	21.014055
+DIS	Walt Disney Co.	54010	595	32.13595
+TEL	TE Connectivity Ltd.	28447	588	16.726836
+CHRW	C. H. Robinson Worldwide, Inc.	60720	572	34.73184
+CZR	Caesars Entertainment, Inc.	33250	560	18.62
+LOW	Lowes Companies Inc.	32626	557	18.172682
+CTSH	Cognizant Technology Solutions Corp.	40660	556	22.60696
+HLT	Hilton Worldwide Holdings Inc.	48435	549	26.590815
+LVS	Las Vegas Sands Corp.	41185	533	21.951605
+SWKS	Skyworks Solutions, Inc.	32457	532	17.267124
+ADI	Analog Devices Inc.	48425	527	25.519975
+TMUS	T-Mobile US, Inc.	72004	521	37.514084
+DG	Dollar General Corp.	18657	521	9.720297
+TSCO	Tractor Supply Co	22152	513	11.363976
+AVGO	Broadcom Inc.	317199	510	161.77149
+MAR	Marriott International Inc.	44805	506	22.67133
+BKNG	Booking Holdings Inc.	92967	503	46.762401
+KR	Kroger Co.	31302	502	15.713604
+TPR	Tapestry, Inc.	29535	491	14.501685
+BWA	Borgwarner Inc.	39380	490	19.2962
+BX	Blackstone Inc.	245000	489	119.805
+VTRS	Viatris Inc.	36903	469	17.307507
+AAL	American Airlines Group Inc.	67788	464	31.453632
+RL	Ralph Lauren Corp.	31187	464	14.470768
+MU	Micron Technology Inc.	54570	463	25.26591
+STZ	Constellation Brands, Inc.	34821	461	16.052481
+CB	Chubb Ltd.	61188	452	27.656976
+SPGI	S&amp;P Global Inc.	43834	445	19.50613
+FIS	Fidelity National Information Services, Inc.	43839	443	19.420677
+BBY	Best Buy CO Inc.	32656	442	14.433952
+ROP	Roper Technologies Inc.	93861	440	41.29884
+UPS	United Parcel Service Inc.	53669	436	23.399684
+CAT	Caterpillar Inc.	59528	434	25.835152
+TDG	Transdigm Group Inc.	58034	411	23.851974
+HD	Home Depot, Inc.	35131	410	14.40371
+BDX	Becton Dickinson &amp; Co.	42404	408	17.300832
+WBA	Walgreens Boots Alliance, Inc.	34763	407	14.148541
+ETN	Eaton Corp PLC	50683	405	20.526615
+AVY	Avery Dennison Corp.	15679	403	6.318637
+PLD	Prologis, Inc.	127272	400	50.9088
+CMCSA	Comcast Corp.		398	0
+CVS	CVS Health Corp.	55237	392	21.652904
+LIN	Linde PLC	49230	390	19.1997
+ANTM	Elevance Health, Inc.	56229	389	21.873081
+SHW	Sherwin Williams Co.	49745	388	19.30106
+EMR	Emerson Electric Co.	47840	383	18.32272
+OMC	Omnicom Group Inc.	52691	382	20.127962
+OMC	Omnicom Group Inc.	52691	382	20.127962
+NCLH	Norwegian Cruise Line Holdings Ltd.	23330	380	8.8654
+FISV	Fiserv Inc.	73645	380	27.9851
+PYPL	Paypal Holdings, Inc.	94167	375	35.312625
+MGM	Mgm Resorts International	45502	374	17.017748
+IRM	Iron Mountain Inc.	40174	371	14.904554
+GLW	Corning	42240	370	15.6288
+PM	Philip Morris International Inc.	60974	369	22.499406
+JPM	J.P. Morgan Chase &amp; Co.	95988	366	35.131608
+C	Citigroup Inc.	70731	360	25.46316
+HSY	Hershey Co.	43527	360	15.66972
+TT	Trane Technologies PLC	64148	356	22.836688
+MOS	Mosaic Co.	33404	356	11.891824
+HCA	Hca Healthcare, Inc.	59816	356	21.294496
+UNH	UnitedHealth Group Inc.	66821	352	23.520992
+BSX	Boston Scientific Corp.	54147	346	18.734862
+CARR	Carrier Global Corp.	51614	343	17.703602
+LW	Lamb Weston Holdings, Inc.	59285	343	20.334755
+COO	Cooper Companies, Inc.	39543	341	13.484163
+NXPI	NXP Semiconductors N.v.	62028	341	21.151548
+PG	Procter &amp; Gamble Co	64024	339	21.704136
+JNJ	Johnson &amp; Johnson	84000	338	28.392
+ITW	Illinois Tool Works Inc.	66624	338	22.518912
+DAL	Delta Air Lines, Inc.	101947	336	34.254192
+CL	Colgate Palmolive Co.	50885	336	17.09736
+COST	Costco Wholesale	50202	336	16.867872
+SYF	Synchrony Financial	57653	333	19.198449
+APD	Air Products &amp; Chemicals, Inc.	66355	333	22.096215
+AMT	American Tower Corp	59881	329	19.700849
+FSLR	First Solar, Inc.	23560	328	7.72768
+GEHC	GE HealthCare	74733	328	24.512424
+OTIS	Otis Worldwide Corp.	49048	325	15.9406
+WFC	Wells Fargo &amp; Company	80012	325	26.0039
+AFL	AFLAC Inc.	63898	324	20.702952
+KMB	Kimberly Clark Corp.	51084	324	16.551216
+DPZ	Dominos Pizza Inc.	31481	322	10.136882
+FDS	Factset Research Systems Inc.	21301	322	6.858922
+K	Kellogg Co.	52936	322	17.045392
+DHR	Danaher Corp.	65010	322	20.93322
+JCI	Johnson Controls International PLC	49465	321	15.878265
+IQV	Iqvia Holdings Inc.	91601	318	29.129118
+WAB	Westinghouse Air Brake Technologies Corp.	48924	317	15.508908
+DOV	Dover Corp.	52946	317	16.783882
+GIS	General Mills Inc.	51906	316	16.402296
+CAG	Conagra Brands Inc.	59177	316	18.699932
+ECL	Ecolab Inc.	49177	316	15.539932
+TSN	Tyson Foods, Inc.	41949	314	13.171986
+LEN	Lennar Corp	109229	314	34.297906
+IBM	International Business Machines Corp.	65463	312	20.424456
+F	Ford Motor Co.	84829	312	26.466648
+BKR	Baker Hughes Co	69676	311	21.669236
+MSI	Motorola Solutions, Inc.	90726	311	28.215786
+COF	Capital One Financial Corp.	93157	307	28.599199
+GM	General Motors Co	91778	303	27.808734
+ENPH	Enphase Energy, Inc.	64379	303	19.506837
+ADM	Archer-Daniels-Midland Co	81467	300	24.4401
+KLAC	KLA Corp.	88831	300	26.6493
+HPE	Hewlett Packard Enterprise Co	66816	300	20.0448
+WYNN	Wynn Resorts Ltd	54089	299	16.172611
+SPG	Simon Property Group Inc.	52166	298	15.545468
+MPWR	Monolithic Power Systems Inc.	49493	296	14.649928
+MCK	Mckesson Corp.	68844	294	20.240136
+GPC	Genuine Parts Co.	38903	293	11.398579
+UBER	Uber Technologies, Inc.	83077	292	24.258484
+LKQ	LKQ Corp.	41841	291	12.175731
+PFE	Pfizer Inc.	74008	291	21.536328
+WBD	Warner Bros. Discovery, Inc.	171163	290	49.63727
+TECH	Bio-Techne Corp.	105484	290	30.59036
+FDX	Fedex Corp.	45976	289	13.287064
+HPQ	HP Inc.	67816	287	19.463192
+UHS	Universal Health Services Inc.	50152	287	14.393624
+GPN	Global Payments Inc.	56245	285	16.029825
+DE	Deere &amp; Co.	94247	284	26.766148
+BAX	Baxter International Inc.	48566	284	13.792744
+IR	Ingersoll Rand Inc.	55400	280	15.512
+CI	Cigna Group	75191	280	21.05348
+AIG	American International Group, Inc.	88585	278	24.62663
+RJF	Raymond James Financial Inc.	126100	277	34.9297
+AMAT	Applied Materials Inc.	96883	277	26.836591
+DHI	Horton D R Inc.	116043	277	32.143911
+PSA	Public Storage	31827	276	8.784252
+MKC	Mccormick &amp; CO Inc.	40141	275	11.038775
+PARAA	Paramount Global	114249	274	31.304226
+MMC	Marsh &amp; Mclennan Companies, Inc.	69634	274	19.079716
+MOH	Molina Healthcare, Inc.	78620	273	21.46326
+BA	Boeing Co.	119873	273	32.725329
+TXN	Texas Instruments Inc.	79577	272	21.644944
+CAH	Cardinal Health Inc.	69024	269	18.567456
+AON	AON PLC	88009	269	23.674421
+CBRE	Cbre Group, Inc.	70802	269	19.045738
+CSGP	Costar Group, Inc.	109250	267	29.16975
+CSCO	Cisco Systems, Inc.	119165	267	31.817055
+MMM	3M Co.	61664	266	16.402624
+EW	Edwards Lifesciences Corp.	50368	265	13.34752
+CRL	Charles River Laboratories International, Inc.	53621	263	14.102323
+ROK	Rockwell Automation, Inc.	64024	262	16.774288
+NLOK	Gen Digital Inc.	96500	262	25.283
+TMO	Thermo Fisher Scientific Inc.	72762	261	18.990882
+LH	Laboratory Corp of America Holdings	61201	261	15.973461
+STT	State Street Corp.	51581	261	13.462641
+USB	US Bancorp	88624	259	22.953616
+FCX	Freeport-mcmoran Inc.	93911	256	24.041216
+WTW	Willis Towers Watson	49706	255	12.67503
+ALB	Albemarle Corp.	57103	253	14.447059
+MET	Metlife Inc.	81672	252	20.581344
+PPG	PPG Industries Inc.	49519	252	12.478788
+ZBH	Zimmer Biomet Holdings, Inc.	66850	250	16.7125
+MSFT	Microsoft Corp.	193770	250	48.4425
+NWSA	News Corp.	77534	249	19.305966
+NFLX	Netflix Inc.	200761	248	49.788728
+SYK	Stryker Corp.	84028	247	20.754916
+EXR	Extra Space Storage Inc.	49954	246	12.288684
+AJG	Arthur J. Gallagher &amp; Co.	63485	244	15.49034
+AES	AES Corp.	52028	244	12.694832
+TFX	Teleflex Inc.	37432	242	9.058544
+MS	Morgan Stanley		241	0
+CRM	Salesforce, Inc.	164985	240	39.5964
+MCHP	Microchip Technology Inc.	51229	240	12.29496
+ALL	Allstate Corp.	68814	239	16.446546
+AMD	Advanced Micro Devices Inc.	127642	238	30.378796
+MSCI	MSCI Inc.	57876	238	13.774488
+RMD	Resmed Inc.	59197	235	13.911295
+CNC	Centene Corp.	79507	234	18.604638
+COR	Cencora	76034	230	17.48782
+BAC	Bank of America Corp.	124221	230	28.57083
+KMX	Carmax Inc.	53353	230	12.27119
+MDT	Medtronic PLC	67073	230	15.42679
+FTV	Fortive Corp.	77370	230	17.7951
+ADBE	Adobe Inc.	196336	229	44.960944
+UAL	United Airlines Holdings, Inc.	81050	229	18.56045
+HAL	Halliburton Co.	87310	228	19.90668
+LRCX	Lam Research Corp.	81126	226	18.334476
+PCAR	Paccar Inc.	93387	224	20.918688
+EMN	Eastman Chemical Co.	78643	224	17.616032
+FOXA	Fox Corp.	97491	223	21.740493
+QCOM	Qualcomm Inc.	105548	223	23.537204
+DECK	Deckers Outdoor Corp.	51320	222	11.39304
+DOW	Dow Inc.	94600	220	20.812
+MAS	Masco Corp.	56636	220	12.45992
+GD	General Dynamics Corp.	102785	220	22.6127
+PGR	Progressive Corp.	71672	218	15.624496
+NOC	Northrop Grumman Corp.	114197	217	24.780749
+SWK	Stanley Black &amp; Decker, Inc.	64305	216	13.88988
+AME	Ametek	68084	214	14.569976
+NUE	Nucor Corp.	105755	213	22.525815
+AMP	Ameriprise Financial Inc.	133296	213	28.392048
+NEM	Newmont Corp.	55338	212	11.731656
+DD	Dupont de Nemours, Inc.	93601	212	19.843412
+DLTR	Dollar Tree, Inc.	15955	211	3.366505
+PRU	Prudential Financial Inc.	91552	210	19.22592
+ANSS	Ansys Inc.	117169	210	24.60549
+BK	Bank of New York Mellon Corp.	80501	209	16.824709
+QRVO	Qorvo, Inc.	56501	207	11.695707
+ICE	Intercontinental Exchange, Inc.	133506	206	27.502236
+EQIX	Equinix Inc.	115896	206	23.874576
+IPG	Interpublic Group OF Companies, Inc.	70319	205	14.415395
+PH	Parker Hannifin Corp.	80647	204	16.451988
+ZTS	Zoetis Inc.	74848	204	15.268992
+SCHW	Schwab Charles Corp.	117672	203	23.887416
+A	Agilent Technologies, Inc.	78825	203	16.001475
+CMI	Cummins Inc.	63827	201	12.829227
+GE	General Electric Co.	73038	201	14.680638
+XOM	Exxon Mobil Corp.	185376	199	36.889824
+ADP	Automatic Data Processing Inc.	64996	197	12.804212
+HUBB	Hubbell Inc.	49030	197	9.65891
+DAY	Dayforce	69111	197	13.614867
+PGRE	Paramount Group, Inc.	103265	196	20.23994
+TXT	Textron Inc.	104326	196	20.447896
+AIZ	Assurant, Inc.	52667	196	10.322732
+TRV	Travelers Companies, Inc.	117491	194	22.793254
+PFG	Principal Financial Group Inc.	78155	194	15.16207
+EPAM	Epam Systems, Inc.	39153	193	7.556529
+T	AT&amp;T Inc.	137176	193	26.474968
+HUM	Humana Inc.	85122	192	16.343424
+XYL	Xylem Inc.	56420	192	10.83264
+HON	Honeywell International Inc.	80363	192	15.429696
+PNC	PNC Financial Services Group, Inc.	104576	191	19.974016
+PTC	PTC Inc.	82574	189	15.606486
+EFX	Equifax Inc.	69056	189	13.051584
+IFF	International Flavors &amp; Fragrances Inc.	57024	188	10.720512
+IDXX	Idexx Laboratories Inc.	61136	188	11.493568
+LMT	Lockheed Martin Corp.	121901	187	22.795487
+RTX	Raytheon Technologies Corp.	117236	187	21.923132
+DGX	Quest Diagnostics Inc.	68163	186	12.678318
+LHX	L3Harris Technologies, Inc.	106472	186	19.803792
+MLM	Martin Marietta Materials Inc.	99816	185	18.46596
+DXCM	Dexcom Inc.	85574	184	15.745616
+PKG	Packaging Corp of America	83406	183	15.263298
+MRK	Merck &amp; Co., Inc.	110827	183	20.281341
+MA	Mastercard Inc.	140777	183	25.762191
+MTD	Mettler Toledo International Inc.	46144	182	8.398208
+SRE	Sempra Energy	150500	182	27.391
+BR	Broadridge Financial Solutions, Inc.	67457	182	12.277174
+MNST	Monster Beverage Corp.	98177	182	17.868214
+BF	Brown Forman Corp.	53271	181	9.642051
+TRMB	Trimble Inc.	83971	178	14.946838
+NRG	NRG Energy, Inc.	74050	177	13.10685
+ZBRA	Zebra Technologies Corp.	64037	177	11.334549
+AOS	Smith A O Corp.	49422	177	8.747694
+NOW	Servicenow, Inc.	214268	176	37.711168
+ABT	Abbott Laboratories	132152	176	23.258752
+MAA	Mid America Apartment Communities Inc.	45501	176	8.008176
+FE	Firstenergy Corp.	151804	175	26.5657
+GS	Goldman Sachs Group Inc.	153492	174	26.707608
+PNR	Pentair PLC	57729	173	9.987117
+CTVA	Corteva, Inc.	77084	172	13.258448
+ABBV	Abbvie Inc.	151991	169	25.686479
+DUK	Duke Energy Corp.	122570	168	20.59176
+LLY	Eli Lilly &amp; Co	157937	168	26.533416
+INTC	Intel Corp.	100100	168	16.8168
+VZ	Verizon Communications Inc.	143498	168	24.107664
+HII	Huntington Ingalls Industries, Inc.	84115	168	14.13132
+CPB	Campbell Soup Co.	70105	167	11.707535
+CE	Celanese Corp.	77662	167	12.969554
+BLK	Blackrock Inc.	162300	166	26.9418
+HOLX	Hologic Inc.	94126	165	15.53079
+FMC	FMC Corp.	59199	163	9.649437
+SBAC	SBA Communications Corp.	69257	163	11.288891
+HIG	Hartford Financial Services Group, Inc.	101119	162	16.381278
+CLX	Clorox CO	72682	160	11.62912
+CLX	Clorox CO	72682	160	11.62912
+GRMN	Garmin Ltd	41063	159	6.529017
+EA	Electronic Arts Inc.	129851	159	20.646309
+SNA	Snap-on Inc.	67206	157	10.551342
+GWW	W.W. Grainger, Inc.	65160	157	10.23012
+NDAQ	Nasdaq, Inc.	117468	157	18.442476
+RSG	Republic Services, Inc.	75422	157	11.841254
+ODFL	Old Dominion Freight Line, Inc.	78853	156	12.301068
+LYB	Lyondellbasell Industries	106365	156	16.59294
+SLB	Schlumberger Limited/nv	118141	154	18.193714
+SJM	J M Smucker Co	74353	153	11.376009
+EQR	Equity Residential	74135	153	11.342655
+TAP	Molson Coors Beverage Co.	80339	152	12.211528
+WM	Waste Management Inc.	97046	151	14.653946
+XEL	Xcel Energy Inc.	140980	151	21.28798
+CVX	Chevron Corp.	175673	151	26.526623
+V	Visa Inc.	149782	151	22.617082
+CDNS	Cadence Design Systems Inc.	114804	151	17.335404
+KHC	Kraft Heinz Co	75128	151	11.344328
+CME	Cme Group Inc.	157285	149	23.435465
+CFG	Citizens Financial Group Inc.	74287	149	11.068763
+CME	Cme Group Inc.	157285	149	23.435465
+WRB	Berkley W R Corp.	113622	148	16.816056
+IP	International Paper CO	87004	148	12.876592
+INTU	Intuit Inc.	184705	148	27.33634
+WELL	Welltower Inc.	117700	146	17.1842
+EXPD	Expeditors International OF Washington Inc.	51321	145	7.441545
+DFS	Discover Financial Services	59905	145	8.686225
+SYY	Sysco Corp.	98704	145	14.31208
+WST	West Pharmaceutical Services Inc.	65395	144	9.41688
+NTRS	Northern Trust Corp.	70565	144	10.16136
+BRO	Brown &amp; Brown, Inc.	68672	143	9.820096
+SO	Southern Co.	164300	143	23.4949
+HAS	Hasbro, Inc.	105855	143	15.137265
+FITB	Fifth Third Bancorp	66030	142	9.37626
+ADSK	Autodesk, Inc.	146199	141	20.614059
+ALLE	Allegion PLC	64092	140	8.97288
+CNP	Centerpoint Energy Inc.	115722	140	16.20108
+SNPS	Synopsys Inc.	90759	140	12.70626
+WMB	Williams Companies, Inc.	126008	139	17.515112
+RF	Regions Financial Corp.	66724	139	9.274636
+UDR	UDR, Inc.	85212	138	11.759256
+IT	Gartner Inc.	119132	137	16.321084
+MPC	Marathon Petroleum Corp.	176205	137	24.140085
+INVH	Invitation Homes Inc.	76008	137	10.413096
+HBAN	Huntington Bancshares Inc.	74173	137	10.161701
+AMGN	Amgen Inc.	166322	136	22.619792
+VMC	Vulcan Materials Co.	99874	136	13.582864
+PWR	Quanta Services, Inc.	108385	135	14.631975
+EBAY	Ebay Inc.	160007	135	21.600945
+ES	Eversource Energy	140991	134	18.892794
+HSIC	Henry Schein Inc.	76005	132	10.03266
+BMY	Bristol Myers Squibb Co.	151172	130	19.65236
+WY	Weyerhaeuser Co.	100256	130	13.03328
+HRL	Hormel Foods Corp.	52099	130	6.77287
+FTNT	Fortinet, Inc.	124446	130	16.17798
+TDY	Teledyne Technologies Inc.	66824	128	8.553472
+KDP	Keurig Dr Pepper Inc.	59669	128	7.637632
+NVDA	Nvidia Corp.	266939	128	34.168192
+URI	United Rentals, Inc.	86568	127	10.994136
+KEY	Keycorp	80737	127	10.253599
+CHD	Church &amp; Dwight CO Inc.	88482	126	11.148732
+HWM	Howmet Aerospace Inc.	58372	126	7.354872
+KEYS	Keysight Technologies, Inc.	85570	125	10.69625
+MCO	Moodys Corp.	115386	125	14.42325
+PSX	Phillips 66	156695	124	19.43018
+KIM	Kimco Realty Corp.	112894	123	13.885962
+JKHY	Henry Jack &amp; Associates Inc.	84531	123	10.397313
+JBHT	Hunt J B Transport Services Inc.	66919	123	8.231037
+MO	Altria Group, Inc.	151447	122	18.476534
+CTAS	Cintas Corp.	62513	121	7.564073
+PHM	Pultegroup Inc.	103517	121	12.525557
+CCI	Crown Castle Inc.	123665	119	14.716135
+VTR	Ventas, Inc.	114544	118	13.516192
+POOL	Pool Corp.	51621	118	6.091278
+GL	Globe Life Inc.	61022	118	7.200596
+VRSK	Verisk Analytics, Inc.	87582	118	10.334676
+ROL	Rollins Inc.	57200	118	6.7496
+BLDR	Builders Firstsource, Inc.	68736	118	8.110848
+AVB	Avalonbay Communities Inc.	80764	117	9.449388
+CSX	CSX Corp.	121000	116	14.036
+MTCH	Match Group, Inc.	139011	116	16.125276
+IEX	Idex Corp.	67128	116	7.786848
+PODD	Insulet Corp.	107199	115	12.327885
+WAT	Waters Corp.	76668	114	8.740152
+TFC	Truist Financial Corp.	109424	114	12.474336
+STE	Steris PLC	68915	113	7.787395
+BEN	Franklin Resources Inc.	138378	113	15.636714
+UNP	Union Pacific Corp.	137770	113	15.56801
+CTLT	Catalent, Inc.	59026	112	6.610912
+ISRG	Intuitive Surgical Inc.	112071	111	12.439881
+JNPR	Juniper Networks Inc.	122443	111	13.591173
+MTB	M&amp;T Bank Corp.	84682	111	9.399702
+NEE	Nextera Energy Inc.	186960	110	20.5656
+GILD	Gilead Sciences, Inc.	205866	110	22.64526
+NSC	Norfolk Southern Corp.	123776	109	13.491584
+AMCR	Amcor PLC	66941	109	7.296569
+DLR	Digital Realty Trust, Inc.	114016	108	12.313728
+IVZ	Invesco Ltd.	111480	108	12.03984
+VLO	Valero Energy Corp.	233331	108	25.199748
+TRGP	Targa Resources Corp.	133130	107	14.24491
+FANG	Diamondback Energy, Inc.	167164	105	17.55222
+CPT	Camden Property Trust	66122	105	6.94281
+L	Loews Corp.	65779	105	6.906795
+J	Jacobs Solutions Inc.	91465	104	9.51236
+LUV	Southwest Airlines Co.	89699	104	9.328696
+MHK	Mohawk Industries Inc.	42888	103	4.417464
+TER	Teradyne, Inc.	98546	103	10.150238
+BLL	Ball Corp.	90927	102	9.274554
+GNRC	Generac Holdings Inc.	70609	101	7.131509
+PAYX	Paychex Inc.	69165	101	6.985665
+COP	ConocoPhillips	205547	101	20.760247
+MRO	Marathon Oil Corp.	126589	101	12.785489
+STLD	Steel Dynamics Inc.	119460	99	11.82654
+BIO	Bio-Rad Laboratories, Inc.	75317	99	7.456383
+DVA	Davita Inc.	68007	99	6.732693
+O	Realty Income Corp.	134421	98	13.173258
+BXP	Boston Properties Inc.	134611	96	12.922656
+PCG	PG&amp;E Corp.	179696	95	17.07112
+CTRA	Coterra Energy Inc.	157111	93	14.611323
+OXY	Occidental Petroleum Corp.	190610	93	17.72673
+KMI	Kinder Morgan, Inc.	132724	93	12.343332
+TYL	Tyler Technologies Inc.	98551	92	9.066692
+CF	CF Industries Holdings, Inc.	140469	92	12.923148
+LDOS	Leidos Holdings, Inc.	106046	91	9.650186
+ATO	Atmos Energy Corp.	91592	88	8.060096
+AEP	American Electric Power CO Inc.	121286	88	10.673168
+ACGL	Arch Capital Group Ltd.	147294	86	12.667284
+CDW	CDW Corp.	105264	86	9.052704
+DVN	Devon Energy Corp.	175300	85	14.9005
+EXC	Exelon Corp.	146180	84	12.27912
+VRTX	Vertex Pharmaceuticals Inc / MA	247549	83	20.546567
+NDSN	Nordson Corp.	85402	82	7.002964
+TROW	Price T Rowe Group Inc.	157096	82	12.881872
+ANET	Arista Networks, Inc.	189124	82	15.508168
+PEG	Public Service Enterprise Group Inc.	143410	82	11.75962
+MRNA	Moderna, Inc.	209627	81	16.979787
+EIX	Edison International	182831	81	14.809311
+AWK	American Water Works Company, Inc.	96531	80	7.72248
+HES	Hess Corp.	216197	78	16.863366
+ARE	Alexandria Real Estate Equities, Inc.	197536	78	15.407808
+EQT	EQT Corp.	135105	78	10.53819
+REG	Regency Centers Corp.	119778	77	9.222906
+ETR	Entergy Corp.	135842	76	10.323992
+FFIV	F5, Inc.	142691	76	10.844516
+NTAP	Netapp, Inc.	154521	74	11.434554
+CEG	Constellation Energy Corp.	143428	73	10.470244
+EOG	Eog Resources Inc.	198556	73	14.494588
+WEC	Wec Energy Group, Inc.	131029	73	9.565117
+ETSY	Etsy Inc.	227025	73	16.572825
+ED	Consolidated Edison Inc.	224220	72	16.14384
+DTE	DTE Energy Co.	144402	71	10.252542
+HST	Host Hotels &amp; Resorts, Inc.	251653	70	17.61571
+VST	Vistra Corp.	149935	70	10.49545
+CINF	Cincinnati Financial Corp.	120704	69	8.328576
+PPL	PPL Corp.	173259	69	11.954871
+OKE	Oneok Inc.	140350	68	9.5438
+AEE	Ameren Corp.	133250	68	9.061
+FAST	Fastenal Co.	46393	67	3.108331
+APA	APA Corp.	208651	66	13.770966
+FRT	Federal Realty Investment Trust	135358	66	8.933628
+META	Meta Platforms, Inc.	379050	64	24.2592
+INCY	Incyte Corp.	267066	62	16.558092
+ORCL	Oracle Corp.	85991	61	5.245451
+PNW	Pinnacle West Capital Corp.	153935	61	9.390035
+RE	Everest RE Group	168893	59	9.964687
+CBOE	Cboe Global Markets, Inc.	179120	58	10.38896
+CMS	CMS Energy Corp.	170276	57	9.705732
+VRSN	Verisign Inc.	217196	56	12.162976
+LNT	Alliant Energy Corp.	173346	56	9.707376
+D	Dominion Energy, Inc.	112683	56	6.310248
+EVRG	Evergy, Inc.	105724	53	5.603372
+NI	Nisource Inc.	174408	53	9.243624
+CPAY	Corpay	50798	53	2.692294
+MKTX	Marketaxess Holdings Inc.	167000	50	8.35
+REGN	Regeneron Pharmaceuticals, Inc.	165843	49	8.126307
+CPRT	Copart Inc.	45224	44	1.989856
+DOC	Physicians Realty Trust	109629	44	4.823676
+PAYC	Paycom Software, Inc.	79173	39	3.087747
+AMZN	Amazon Com Inc.	36274	37	1.342138
+ESS	Essex Property Trust, Inc.	93662	37	3.465494
+PEAK	Healthpeak Properties, Inc.	238548	32	7.633536
+VICI	Vici Properties Inc.	376391	30	11.29173
+GOOG	Alphabet Inc.	304930	29	8.84297
+BIIB	Biogen Inc.	173764	23	3.996572
+NVR	NVR Inc.	75700	23	1.7411
+EXPE	Expedia Group, Inc.	105372	10	1.05372
+BRK.B	Berkshire Hathaway Inc.	76726	5	0.38363
+TTWO	Take Two Interactive Software Inc.	75276	2	0.150552
+ABNB	Airbnb, Inc.	243757	1	0.243757

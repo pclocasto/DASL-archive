@@ -1,0 +1,6 @@
+How often do you use the Internet?	Every day	At least once a week but not every day	Once a week or less
+"Income Less than $25,000"	104	48	23
+"$25,000 to $49,999"	154	35	15
+"$50,000 to $84,999"	217	25	12
+"$85,000 to $124,999"	214	23	7
+"$125,000 or more"	160	17	1

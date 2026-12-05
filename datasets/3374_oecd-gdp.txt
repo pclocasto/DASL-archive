@@ -1,0 +1,25 @@
+Country	1988 GDP.Capita	1998.2000 GDP.Capita
+Australia	18558	23713
+Austria	25626	31192
+Belgium	24204	30506
+Canada	19349	22605
+Denmark	31517	38136
+Finland	25682	31246
+France	24663	29744
+Germany	27196	32256
+Greece	10606	13181
+Ireland	13050	27282
+Italy	17339	20710
+Japan	36301	44154
+Korea	7038	12844
+Mexico	3024	3685
+Netherlands	23159	30720
+New Zealand	15480	17979
+Norway	28241	37934
+Portugal	8935	12756
+Spain	12879	17197
+Sweden	26634	30873
+Switzerland	43375	46330
+Turkey	2457	2947
+United Kingdom	17676	22153
+United States	25324	31296

@@ -1,0 +1,71 @@
+Country	Internet Users per 100 - 2000	Internet Users per 100 - 2014
+Iceland	44.47	98.16
+Falkland Islands (Malvinas)	58.62	97.6
+Bermuda	42.95	96.8
+Norway	52	96.3
+Denmark	39.17	95.99
+Andorra	10.54	95.9
+Liechtenstein	36.52	95.21
+Luxembourg	22.89	94.67
+Faeroe Islands	32.92	94.66
+Netherlands	43.98	93.17
+Sweden	45.69	92.52
+Monaco	42.18	92.4
+Finland	37.25	92.38
+United Kingdom	26.82	91.61
+Niue	26.51	91.55
+Qatar	4.86	91.49
+Bahrain	6.15	91
+Japan	29.99	90.58
+United Arab Emirates	23.63	90.4
+United States	43.08	87.36
+Canada	51.3	87.12
+Switzerland	47.1	87
+Germany	30.22	86.19
+New Zealand	47.38	85.5
+Belgium	29.43	85
+Australia	46.76	84.56
+"Korea, Republic of"	44.7	84.33
+Estonia	28.58	84.24
+Aruba	15.44	83.78
+France	14.31	83.75
+Singapore	36	82
+Austria	33.73	81
+Slovakia	9.43	79.98
+Czech Republic	9.78	79.71
+Ireland	17.85	79.69
+Puerto Rico	10.47	78.78
+Kuwait	6.73	78.7
+Bahamas	8	76.92
+Barbados	3.97	76.67
+Spain	13.62	76.19
+Hungary	7	76.13
+Latvia	6.32	75.83
+Lebanon	7.95	74.7
+"China, Hong Kong Special Administrative Region"	27.83	74.56
+Cayman Islands		74.1
+Malta	13.11	73.17
+Chile	16.6	72.35
+Lithuania	6.43	72.13
+Slovenia	15.11	71.59
+Israel	20.87	71.45
+Russian Federation	1.98	70.52
+Anguilla	22.41	70.39
+Oman	3.52	70.22
+New Caledonia	13.94	70
+"China, Macao Special Administrative Region"	13.61	69.78
+Cyprus	15.26	69.33
+Guam	16.11	69.27
+Brunei Darussalam	9	68.77
+Croatia	6.64	68.57
+The former Yugoslav Republic of Macedonia	2.49	68.06
+Malaysia	21.38	67.5
+Greenland	31.75	66.7
+Poland	7.29	66.6
+Saint Kitts and Nevis	5.86	65.4
+Trinidad and Tobago	7.72	65.1
+Argentina	7.04	64.7
+Portugal	16.43	64.59
+Antigua and Barbuda	6.48	64
+Saudi Arabia	2.21	63.7
+Greece	9.14	63.21

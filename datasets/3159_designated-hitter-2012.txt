@@ -1,0 +1,31 @@
+League	Team	R/G	HR
+AL	Los Angeles Angels	4.73	187
+AL	Texas Rangers	4.99	200
+AL	Detroit Tigers	4.48	163
+AL	Kansas City Royals	4.17	131
+AL	New York Yankees	4.96	245
+AL	Boston Red Sox	4.53	165
+AL	Minnesota Twins	4.33	131
+AL	Chicago White Sox	4.62	211
+AL	Cleveland Indians	4.12	136
+AL	Baltimore Orioles	4.40	214
+AL	Toronto Blue Jays	4.42	198
+AL	Tampa Bay Rays	4.30	175
+AL	Oakland Athletics	4.40	195
+AL	Seattle Mariners	3.82	149
+NL	Colorado Rockies	4.68	166
+NL	St. Louis Cardinals	4.72	159
+NL	San Francisco Giants	4.43	103
+NL	Washington Nationals	4.51	194
+NL	Milwaukee Brewers	4.79	202
+NL	Arizona Diamondbacks	4.53	165
+NL	Philadelphia Phillies	4.22	158
+NL	Los Angeles Dodgers	3.93	116
+NL	Cincinnati Reds	4.13	172
+NL	New York Mets	4.01	139
+NL	Atlanta Braves	4.32	149
+NL	San Diego Padres	4.02	121
+NL	Miami Marlins	3.76	137
+NL	Pittsburgh Pirates	4.02	170
+NL	Chicago Cubs	3.78	137
+NL	Houston Astros	3.60	146

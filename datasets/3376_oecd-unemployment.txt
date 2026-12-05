@@ -1,0 +1,39 @@
+Country	2016 Unemployment(%)
+Australia	5.7
+Austria	5.9
+Belgium	7.2
+Canada	6.9
+Chile	6.6
+Colombia	9.2
+Czech Republic	3.6
+Denmark	6.3
+Estonia	6.7
+Finland	8.7
+France	10
+Germany	3.9
+Greece	23.2
+Hungary	4.5
+Iceland	2.7
+Ireland	7.1
+Israel	4.4
+Italy	11.7
+Japan	3.1
+Korea	3.6
+Latvia	9.3
+Luxembourg	5.9
+Mexico	3.7
+Netherlands	5.5
+New Zealand	5.2
+Norway	4.5
+Poland	5.6
+Portugal	10.3
+Russia	5.4
+Slovak Republic	9.1
+Slovenia	7.9
+South Africa	27.2
+Spain	18.7
+Sweden	6.9
+Switzerland	4.6
+Turkey	11.6
+United Kingdom	4.7
+United States	4.7

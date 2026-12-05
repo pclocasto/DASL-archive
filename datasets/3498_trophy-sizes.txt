@@ -1,0 +1,17 @@
+award	year	size	Century
+Americas Cup	1851	27	19th
+Claret Jug (British Open)	1873		19th
+Kentucky Derby	1875	22	19th
+Wimbleton Men's Seingles	1887	18.5	19th
+Stanley Cup	1892	35.2	19th
+Davis Cup	1900	42	19th
+Ryder Cup	1927	17	20th
+Oscar	1929	13.5	20th
+Jules Rimet Trophy (Word Cup Soccar)	1929	14	20th
+Heisman Trphy	1935	15	20th
+Borg Warner Tropny (Indy 500)	1936	64	20th
+Primetime Emmy	1949	15.5	20th
+Vince Lombardi Trophy	1967	22	20th
+Commissioner's Trophy (Wold Series)	1967	24	20th
+Larry O'Brien NBA Trophy	1977	24	20th
+Webb Ellis Cup (Rugby)	1987	15	20th

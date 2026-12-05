@@ -1,0 +1,36 @@
+Country	GDP Growth Rate(%)
+Australia	2.44
+Austria	1.61
+Belgium	1.19
+Canada	1.43
+Chile	1.59
+Czech Republic	2.33
+Denmark	1.29
+Estonia	1.72
+Finland	1.39
+France	1.1
+Germany	1.78
+Greece	-0.05
+Hungary	1.86
+Iceland	7.2
+Ireland	5.22
+Israel	4.04
+Italy	0.99
+Japan	1.04
+Korea	2.83
+Latvia	1.95
+Luxembourg	4.19
+Mexico	2.04
+Netherlands	2.13
+New Zealand	3.95
+Norway	1.08
+Poland	2.68
+Portugal	1.4
+Slovak Republic	3.29
+Slovenia	2.49
+Spain	3.24
+Sweden	3.05
+Switzerland	1.31
+Turkey	3.07
+United Kingdom	1.81
+United States	1.62

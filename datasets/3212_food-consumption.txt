@@ -1,0 +1,31 @@
+Country	Alcohol	Meat
+Australia	29.56	242.22
+Austria	40.46	242.22
+Belgium	34.32	197.34
+Canada	26.62	219.56
+Czech Republic	43.81	166.98
+Denmark	40.59	256.96
+Finland	25.01	146.08
+France	24.88	225.28
+Germany	37.44	182.82
+Greece	17.68	201.30
+Hungary	29.25	179.52
+Iceland	15.94	178.20
+Ireland	55.80	194.26
+Italy	21.68	200.64
+Japan	14.59	93.28
+Luxembourg	34.32	197.34
+Mexico	13.52	126.50
+Netherlands	23.87	201.08
+New Zealand	25.22	228.58
+Norway	17.58	129.80
+Poland	20.70	155.10
+Portugal	33.02	194.92
+Slovakia	26.49	121.88
+South Korea	17.60	93.06
+Spain	28.05	259.82
+Sweden	20.07	155.32
+Switzerland	25.32	159.72
+Turkey	3.28	42.68
+United Kingdom	30.32	171.16
+United States	26.36	267.30

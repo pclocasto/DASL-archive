@@ -1,0 +1,263 @@
+Company	Country	Sales	Assets($B)	Market Value	Profits	Sector
+ICBC	China	134.80	2813.50	237.30	37.80	Finance
+JPMorgan Chase	United States	108.20	2359.10	191.40	21.30	Finance
+Exxon Mobil	United States	420.70	333.80	400.40	44.90	Oil and Gas
+HSBC Holdings	United Kingdom	104.90	2684.10	201.30	14.30	Finance
+Royal Dutch Shell	Netherlands	467.20	360.30	213.10	26.60	Oil and Gas
+PetroChina	China	308.90	347.80	261.20	18.30	Oil and Gas
+Bank of China	China	98.10	2033.80	131.70	22.10	Finance
+Wells Fargo	United States	91.20	1423.00	201.30	18.90	Finance
+Chevron	United States	222.60	233.00	232.50	26.20	Oil and Gas
+Apple	United States	164.70	196.10	416.60	41.70	Electronics
+Gazprom	Russia	144.00	339.30	111.40	40.60	Oil and Gas
+BP	United Kingdom	370.90	301.00	130.40	11.60	Oil and Gas
+Citigroup	United States	90.70	1864.70	143.60	7.50	Finance
+Petrobras	Brazil	144.10	331.60	120.70	11.00	Oil and Gas
+BNP Paribas	France	126.20	2504.20	71.30	8.60	Finance
+Total	France	240.50	224.10	115.50	14.10	Oil and Gas
+Sinopec-China Petroleum	China	411.70	200.00	106.90	10.10	Oil and Gas
+Mitsubishi UFJ Financial	Japan	59.00	2653.10	85.70	11.90	Finance
+Bank of America	United States	100.10	2210.00	135.50	4.20	Finance
+ENI	Italy	163.70	185.20	86.30	10.00	Oil and Gas
+Statoil	Norway	126.80	140.20	78.10	12.40	Oil and Gas
+Commonwealth Bank	Australia	47.80	735.20	117.50	7.30	Finance
+Itaú Unibanco Holding	Brazil	70.50	453.60	82.00	6.20	Finance
+Banco Santander	Spain	108.80	1647.80	82.10	2.90	Finance
+Westpac Banking Group	Australia	43.90	699.60	98.90	6.20	Finance
+Royal Bank of Canada	Canada	38.30	838.50	87.20	7.70	Finance
+Sumitomo Mitsui Financial	Japan	47.30	1733.20	57.60	6.30	Finance
+Bank of Communications	China	43.50	846.40	56.70	9.40	Finance
+National Australia Bank	Australia	49.20	791.30	76.30	4.20	Finance
+Rosneft	Russia	68.80	126.30	73.20	11.20	Oil and Gas
+Lukoil	Russia	116.30	99.00	55.40	11.00	Oil and Gas
+ANZ	Australia	37.50	666.90	81.20	5.90	Finance
+Banco do Brasil	Brazil	69.00	552.20	37.90	6.00	Finance
+TD Bank Group	Canada	30.60	819.40	76.90	6.70	Finance
+ConocoPhillips	United States	58.40	117.10	72.10	8.40	Oil and Gas
+Mizuho Financial	Japan	32.80	2005.00	53.70	5.90	Finance
+Bank of Nova Scotia	Canada	27.60	737.20	70.60	6.40	Finance
+BBVA-Banco Bilbao Vizcaya	Spain	52.10	840.80	54.70	2.20	Finance
+Standard Chartered	United Kingdom	26.90	636.50	64.40	4.90	Finance
+China Merchants Bank	China	28.40	547.00	44.10	7.30	Finance
+Tesco	United Kingdom	102.80	81.10	46.90	4.50	retail
+Cnooc	Hong Kong-China	39.20	73.20	84.30	10.10	Oil and Gas
+Hon Hai Precision	Taiwan	132.10	65.80	32.10	10.70	Electronics
+Ecopetrol	Colombia	39.00	64.40	116.20	8.40	Oil and Gas
+US Bancorp	United States	22.20	353.90	63.80	5.60	Finance
+Hitachi	Japan	116.80	113.20	28.50	4.20	Electronics
+Reliance Industries	India	70.30	64.20	50.40	3.90	Oil and Gas
+Phillips 66	United States	166.10	48.10	39.90	4.10	Oil and Gas
+Bank of Montreal	Canada	20.90	542.90	41.00	4.10	Finance
+Repsol YPF	Spain	77.70	81.20	28.80	2.70	Oil and Gas
+Suncor Energy	Canada	38.80	76.80	47.30	2.80	Oil and Gas
+PTT PCL	Thailand	89.90	53.30	32.90	3.40	Oil and Gas
+Société Générale	France	107.80	1648.90	29.50	1.00	Finance
+Occidental Petroleum	United States	24.30	64.20	67.40	4.60	Oil and Gas
+UniCredit Group	Italy	54.20	1221.90	29.00	1.10	Finance
+Oil & Natural Gas	India	28.90	52.10	50.50	5.50	Oil and Gas
+TNK-BP Holding	Russia	43.30	43.30	33.00	7.60	Oil and Gas
+Canadian Imperial Bank	Canada	17.10	393.20	32.30	3.30	Finance
+BG Group	United Kingdom	19.30	64.40	60.60	4.60	Oil and Gas
+Wesfarmers	Australia	59.00	42.90	51.90	2.20	retail
+Surgutneftegas	Russia	23.40	51.40	33.70	7.20	Oil and Gas
+Bank of New York Mellon	United States	15.10	359.00	33.50	2.40	Finance
+Valero Energy	United States	139.20	44.50	24.40	2.10	Oil and Gas
+Dell	United States	56.90	47.50	25.00	2.40	Electronics
+JX Holdings	Japan	129.50	80.70	14.40	2.10	Oil and Gas
+Carrefour	France	101.30	59.40	19.80	1.60	retail
+Seven & I Holdings	Japan	58.90	47.60	27.40	1.60	retail
+Marathon Petroleum	United States	76.50	27.20	29.10	3.40	Oil and Gas
+Standard Bank Group	South Africa	21.00	182.00	19.90	1.90	Finance
+Hess	United States	37.70	43.40	24.80	2.00	Oil and Gas
+SEB	Sweden	14.40	376.80	23.50	1.80	Finance
+Svenska Handelsbanken	Sweden	11.50	367.00	28.20	2.20	Finance
+Sumitomo Mitsui Trust	Japan	15.40	415.40	18.40	2.00	Finance
+Natixis	France	19.20	658.00	13.20	2.20	Finance
+Apache	United States	17.10	60.70	29.60	2.00	Oil and Gas
+Toshiba	Japan	73.70	65.10	21.30	0.90	Electronics
+Swedbank	Sweden	10.90	283.80	27.40	2.20	Finance
+Anadarko Petroleum	United States	13.40	52.60	42.70	2.40	Oil and Gas
+Woolworths	Australia	56.40	21.50	46.30	1.90	retail
+DBS Group	Singapore	8.80	288.90	30.70	3.10	Finance
+Danske Bank	Denmark	22.60	615.60	19.10	0.80	Finance
+Canadian Natural Resources	Canada	14.70	49.20	36.00	1.90	Oil and Gas
+Husky Energy	Canada	22.50	35.30	29.00	2.00	Oil and Gas
+Deutsche Bank	Germany	55.00	2652.60	41.30	0.40	Finance
+OMV Group	Austria	56.30	39.80	14.70	1.80	Oil and Gas
+KBC Group	Belgium	21.70	338.70	16.30	0.80	Finance
+Kroger	United States	96.80	24.70	16.30	1.50	retail
+Inpex	Japan	14.30	36.90	20.60	2.30	Oil and Gas
+Marathon Oil	United States	15.60	35.30	24.80	1.60	Oil and Gas
+Indian Oil	India	70.80	43.20	14.20	0.80	Oil and Gas
+SK Innovation	South Korea	65.10	31.80	13.70	1.10	Oil and Gas
+Lloyds Banking Group	United Kingdom	75.60	1495.90	53.80	(2.30)	Finance
+FirstRand	South Africa	8.40	94.10	18.00	1.60	Finance
+Barclays	United Kingdom	55.70	2422.50	62.30	(1.70)	Finance
+SK Holdings	South Korea	106.30	85.20	7.00	0.90	Oil and Gas
+Royal Bank of Scotland	United Kingdom	42.10	2133.10	52.00	(9.40)	Finance
+Macy's	United States	27.70	21.00	16.20	1.30	retail
+Las Vegas Sands	United States	11.10	22.20	44.10	1.50	Electronics
+Cenovus Energy	Canada	16.90	24.30	24.40	1.00	Oil and Gas
+Ahold	Netherlands	43.30	19.40	15.70	1.10	retail
+Hewlett-Packard	United States	118.70	106.70	43.10	(12.90)	Electronics
+Raiffeisen Bank International	Austria	13.90	190.50	7.60	1.30	Finance
+Intesa Sanpaolo	Italy	47.70	813.80	26.40	(10.60)	Finance
+Crédit Agricole	France	51.20	2431.40	23.40	(8.30)	Finance
+National Bank of Canada	Canada	7.10	184.00	12.30	1.60	Finance
+Lotte Shopping	South Korea	22.20	34.60	10.30	1.00	retail
+TJX Cos	United States	25.90	9.50	32.80	1.90	retail
+Sysco	United States	43.40	12.40	19.80	1.10	retail
+Woodside Petroleum	Australia	6.40	23.90	31.90	3.00	Oil and Gas
+Tatneft	Russia	13.00	19.50	14.80	2.10	Oil and Gas
+Kyocera	Japan	14.40	24.00	17.10	1.00	Electronics
+EOG Resources	United States	11.70	27.30	35.40	0.60	Oil and Gas
+J Sainsbury	United Kingdom	35.70	19.70	10.40	1.00	retail
+Kasikornbank	Thailand	6.00	67.80	17.50	1.20	Finance
+Murphy Oil	United States	28.60	17.50	11.80	1.00	Oil and Gas
+TE Connectivity	Switzerland	13.20	18.10	17.60	1.10	Electronics
+Fujitsu	Japan	54.00	35.00	9.20	0.50	Electronics
+Quanta Computer	Taiwan	34.40	24.60	8.50	0.80	Electronics
+Falabella	Chile	11.50	17.90	26.80	0.80	retail
+CIC Group	France	15.50	302.30	5.80	0.80	Finance
+Cencosud	Chile	19.10	19.70	17.40	0.60	retail
+Wm Morrison Supermarkets	United Kingdom	28.80	16.60	9.50	1.00	retail
+Novatek	Russia	6.90	15.10	31.30	2.30	Oil and Gas
+Grupo Pão de Açúcar	Brazil	24.90	16.80	14.10	0.50	retail
+Kohl's	United States	19.30	13.90	11.40	1.00	retail
+HollyFrontier	United States	20.10	10.30	10.80	1.70	Oil and Gas
+Galp Energia	Portugal	24.40	18.00	13.10	0.50	Oil and Gas
+George Weston	Canada	32.80	21.90	9.10	0.50	retail
+PKN Orlen	Poland	38.80	16.90	7.40	0.80	Oil and Gas
+Commerzbank	Germany	25.50	838.30	9.20	0.00	Finance
+MOL Hungarian Oil	Hungary	24.60	21.60	7.50	0.70	Oil and Gas
+Erste Group Bank	Austria	15.50	271.70	12.30	(0.90)	Finance
+Idemitsu Kosan	Japan	52.10	32.40	3.50	0.80	Oil and Gas
+Metro Group	Germany	88.00	45.80	9.30	0.00	retail
+Lenovo Group	China	29.60	15.50	10.40	0.50	Electronics
+Genting	Malaysia	5.60	21.50	11.60	1.40	Electronics
+Magnit	Russia	14.40	5.50	18.80	0.80	retail
+Marks & Spencer	United Kingdom	15.90	11.60	9.10	0.80	retail
+S-Oil	South Korea	30.80	11.70	9.40	0.50	Oil and Gas
+Formosa Petrochemical	Taiwan	30.20	15.40	26.50	0.10	Oil and Gas
+Tesoro	United States	33.00	10.70	7.80	0.70	Oil and Gas
+Devon Energy	United States	9.50	43.30	23.60	(0.20)	Oil and Gas
+Safeway	United States	44.20	14.70	6.00	0.60	retail
+Chesapeake Energy	United States	12.30	41.60	15.00	(0.80)	Oil and Gas
+Pgnig Group	Poland	8.80	15.50	11.00	0.70	Oil and Gas
+Noble Energy	United States	4.20	17.60	20.80	1.00	Oil and Gas
+Agilent Technologies	United States	6.90	10.70	14.90	1.10	Electronics
+LG Display	South Korea	26.10	23.00	10.40	0.20	Electronics
+Bank Hapoalim	Israel	5.10	100.80	5.90	0.70	Finance
+SJM Holdings	Hong Kong-China	10.30	4.80	13.10	0.90	Electronics
+Asustek Computer	Taiwan	15.20	8.70	8.80	0.80	Electronics
+NEC	Japan	36.70	29.90	6.90	(1.30)	Electronics
+Isetan Mitsukoshi Holdings	Japan	15.00	14.90	5.30	0.70	retail
+Dexia	Belgium	26.60	534.90	0.10	(16.20)	Finance
+Bank of Yokohama	Japan	3.60	155.10	7.10	0.60	Finance
+Galaxy Entertainment	Hong Kong-China	7.30	5.70	16.70	1.00	Electronics
+Nordstrom	United States	12.10	8.10	10.60	0.70	retail
+SM Investments	Philippines	5.30	13.60	16.60	0.60	retail
+Whole Foods Market	United States	12.20	5.10	16.10	0.50	retail
+Canara Bank	India	6.70	74.40	3.50	0.70	Finance
+Rexel	France	17.70	13.40	6.40	0.40	Electronics
+Jeronimo Martins	Portugal	14.00	5.90	12.80	0.50	retail
+Banque Nationale de Belgique	Belgium	2.40	165.80	1.40	1.20	Finance
+Finatis	France	54.90	40.00	0.50	0.20	retail
+Murata Manufacturing	Japan	7.10	12.00	15.60	0.40	Electronics
+Bank of Ireland	Ireland	8.20	195.30	6.00	(2.40)	Finance
+Avnet	United States	25.20	10.60	5.00	0.50	Electronics
+Chiba Bank	Japan	2.40	132.20	6.00	0.50	Finance
+Santos	Australia	3.40	17.70	13.10	0.50	Oil and Gas
+Sears Holdings	United States	39.90	19.30	5.50	(1.10)	retail
+Banca MPS	Italy	12.10	288.90	3.20	(4.10)	Finance
+Talisman Energy	Canada	7.30	21.90	12.70	0.10	Oil and Gas
+KazMunaiGas Exploration	Kazakhstan	5.30	10.40	7.90	1.10	Oil and Gas
+Arrow Electronics	United States	20.40	10.80	4.40	0.50	Electronics
+National Bank of Greece	Greece	10.40	137.00	1.00	(16.00)	Finance
+Flextronics International	Singapore	24.70	11.20	4.50	0.40	Electronics
+Aozora Bank	Japan	1.60	61.30	5.10	0.60	Finance
+Keyence	Japan	2.60	8.60	18.30	0.80	Electronics
+Continental Resources	United States	2.60	9.10	17.20	0.70	Oil and Gas
+Bharat Petroleum	India	36.70	15.30	5.40	0.20	Oil and Gas
+Delhaize Group	Belgium	29.20	15.80	5.50	0.10	retail
+Bank of Greece	Greece	5.40	210.70	0.40	0.30	Finance
+Innolux	Taiwan	16.30	20.60	5.40	(1.00)	Electronics
+Canadian Oil Sands	Canada	3.70	10.20	10.20	1.00	Oil and Gas
+Colruyt	Belgium	10.50	4.20	8.20	0.50	retail
+Tullow Oil	United Kingdom	2.40	9.40	17.20	0.60	Oil and Gas
+Cosmo Oil	Japan	37.60	20.00	1.80	(0.10)	Oil and Gas
+MGM Resorts	United States	9.20	26.30	6.40	(1.80)	Electronics
+Shoprite Holdings	South Africa	10.10	3.70	10.20	0.40	retail
+El Puerto de Liverpool	Mexico	5.00	6.60	15.50	0.50	retail
+EnCana	Canada	5.20	18.70	15.00	(2.80)	Oil and Gas
+Samsung SDI	South Korea	5.10	10.20	5.50	1.30	Electronics
+GS Holdings	South Korea	8.70	12.00	5.40	0.40	Oil and Gas
+Metro Inc	Canada	12.10	5.20	6.00	0.50	retail
+Ingram Micro	United States	37.80	11.50	3.00	0.30	Electronics
+Hindustan Petroleum	India	32.60	16.80	1.90	0.00	Oil and Gas
+Delta Electronics	Taiwan	5.80	6.30	9.80	0.50	Electronics
+Wynn Resorts	United States	5.20	7.30	12.10	0.50	Electronics
+Showa Shell Sekiyu	Japan	30.30	14.00	2.60	0.00	Oil and Gas
+Bank Leumi	Israel	4.70	100.70	5.10	0.20	Finance
+Essar Energy	United Kingdom	16.70	17.40	2.90	(0.60)	Oil and Gas
+Pegatron	Taiwan	29.80	13.50	3.30	0.20	Electronics
+Oil & Gas Development	Pakistan	1.80	3.60	8.70	1.00	Oil and Gas
+Amphenol	United States	4.30	5.20	11.60	0.60	Electronics
+Supervalu	United States	34.80	11.90	0.90	(0.50)	retail
+Thai Oil	Thailand	14.60	5.60	4.70	0.40	Oil and Gas
+AU Optronics	Taiwan	13.00	18.20	3.80	(1.90)	Electronics
+Jabil Circuit	United States	17.60	8.20	3.90	0.40	Electronics
+Caesars Entertainment	United States	8.60	28.00	2.10	(1.50)	Electronics
+Caltex Australia	Australia	24.20	5.00	6.20	0.10	Oil and Gas
+Empire	Canada	17.40	7.00	4.20	0.40	retail
+Denbury Resources	United States	2.50	11.10	7.00	0.50	Oil and Gas
+Pioneer Natural Resources	United States	3.20	13.10	17.30	0.20	Oil and Gas
+Melco Crown Entertainment	Hong Kong-China	4.10	7.90	11.50	0.40	Electronics
+TPK Holding	Taiwan	5.90	3.40	6.70	0.50	Electronics
+Samsung Electro-Mechanics	South Korea	7.00	6.50	6.40	0.40	Electronics
+Hoya	Japan	4.40	6.70	8.20	0.50	Electronics
+Crown Ltd	Australia	2.80	5.90	9.40	0.50	Electronics
+Concho Resources	United States	1.80	8.60	10.10	0.40	Oil and Gas
+Petronas Dagangan	Malaysia	9.60	3.20	7.40	0.30	Oil and Gas
+X5 Retail Group	Russia	15.80	9.60	5.00	(0.10)	retail
+Compal Electronics	Taiwan	23.10	9.80	3.00	0.20	Electronics
+Neste Oil	Finland	23.70	9.70	3.80	0.20	Oil and Gas
+Crescent Point Energy	Canada	2.00	12.20	14.40	0.20	Oil and Gas
+Wistron	Taiwan	22.20	9.40	2.50	0.20	Electronics
+Plains Exploration	United States	2.60	17.30	6.10	0.30	Oil and Gas
+CVR Energy	United States	8.60	3.60	4.80	0.40	Oil and Gas
+TDK	Japan	9.80	12.60	4.60	0.00	Electronics
+Western Refining	United States	9.50	2.50	3.10	0.40	Oil and Gas
+Oil India	India	1.90	4.50	6.10	0.70	Oil and Gas
+Pacific Rubiales Energy	Canada	3.90	7.10	7.10	0.50	Oil and Gas
+Tech Data	United States	25.40	6.80	1.90	0.20	Electronics
+Hellenic Petroleum	Greece	13.80	9.70	3.30	0.10	Oil and Gas
+Lawson	Japan	5.90	6.40	7.10	0.30	retail
+OPAP	Greece	5.20	2.30	2.80	0.70	Electronics
+JC Penney	United States	13.00	9.80	3.40	(1.00)	retail
+PBF Energy	United States	20.10	4.30	3.80	0.00	Oil and Gas
+DIA	Spain	13.40	4.40	4.90	0.20	retail
+Saras	Italy	15.70	5.20	1.10	(0.10)	Oil and Gas
+J Front Retailing	Japan	11.60	9.40	3.80	0.20	retail
+Takashimaya	Japan	10.60	9.80	3.00	0.10	retail
+Acer	Taiwan	14.80	7.80	2.50	(0.10)	Electronics
+Grupa Lotos	Poland	10.20	6.50	1.80	0.30	Oil and Gas
+Inventec	Taiwan	13.90	6.90	1.30	0.10	Electronics
+Cabot Oil & Gas	United States	1.20	4.60	14.10	0.10	Oil and Gas
+Gemalto	Netherlands	2.90	3.60	8.10	0.30	Electronics
+Southwestern Energy	United States	2.70	6.70	13.50	(0.70)	Oil and Gas
+Dragon Oil	United Arab Emirates	1.20	3.80	4.80	0.60	Oil and Gas
+Range Resources	United States	1.50	6.70	13.40	0.00	Oil and Gas
+Metcash	Australia	12.80	4.10	3.90	0.10	retail
+Kesko	Finland	12.80	5.80	3.20	0.20	retail
+Motor Oil	Greece	12.80	3.40	1.20	0.10	Oil and Gas
+WPG Holdings	Taiwan	12.20	4.10	1.80	0.20	Electronics
+Hikvision	China	0.80	1.30	12.30	0.20	Electronics
+Whiting Petroleum	United States	2.20	7.30	6.10	0.40	Oil and Gas
+Dillard's	United States	6.80	4.00	3.80	0.30	retail
+EQT	United States	1.60	8.80	10.00	0.20	Oil and Gas
+BIM Birlelik Magazalar	Turkey	5.50	1.20	7.50	0.20	retail
+Omron	Japan	7.50	6.10	5.50	0.20	Electronics
+EFG International	Switzerland	1.30	25.80	2.10	0.10	Finance
+Cimarex Energy	United States	1.60	6.30	6.80	0.40	Oil and Gas
+San-Ai Oil	Japan	11.20	2.60	0.40	0.10	Oil and Gas

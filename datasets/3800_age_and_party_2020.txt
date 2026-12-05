@@ -1,0 +1,5 @@
+Rep/lean_Rp	Dem/Lean_dem	Neither/No Answer
+95	185	20
+113	120	18
+118	115	18
+123	120	8

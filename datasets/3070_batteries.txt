@@ -1,0 +1,17 @@
+TimetoFail	Condition	Brand	Group
+181	Room Temp	A	RA
+187	Room Temp	B	RB
+150	Room Temp	C	RC
+173	Room Temp	D	RD
+85	Cold	A	CA
+80	Cold	B	CB
+93	Cold	C	CC
+87	Cold	D	CD
+180	Room Temp	A	RA
+192	Room Temp	B	RB
+159	Room Temp	C	RC
+190	Room Temp	D	RD
+85	Cold	A	CA
+87	Cold	B	CB
+100	Cold	C	CC
+98	Cold	D	CD

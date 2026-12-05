@@ -1,0 +1,65 @@
+Rank	Archer.W	Nation.W	X10s.W	Xs.W	Score.W	Archer.M	Nation.M	X10s.M	Xs.M	Score.M
+1	Lim Si-hyeon	South Korea	48	21	694	Kim Woo-jin	South Korea	43	17	686
+2	Nam Su-hyeon	South Korea	44	13	688	Kim Je-deok	South Korea	42	13	682
+3	Yang Xiaolei	China	34	11	673	Florian Unruh	Germany	39	15	681
+4	Casey Kaufhold	United States	34	8	672	Dhiraj Bommadevara	India	39	14	681
+5	Elif Berra Gkkr	Turkey	31	10	671	Lee Woo-seok	South Korea	35	19	681
+6	Diananda Choirunisa	Indonesia	33	12	670	Baptiste Addis	France	36	11	678
+7	Michelle Kroppen	Germany	31	14	670	Brady Ellison	United States	34	15	677
+8	Alejandra Valencia	Mexico	34	17	669	Mete Gazoz	Turkey	37	18	676
+9	Li Jiaman	China	33	7	667	Thomas Chirault	France	34	14	676
+10	Elisabeth Straka	Austria	30	7	667	Berkim Tmer	Turkey	34	7	676
+11	Ankita Bhakat	India	30	9	666	Matas Grande	Mexico	33	8	676
+12	Satsuki Noda	Japan	30	8	666	Wang Yan	China	34	12	675
+13	Jeon Hun-young	South Korea	31	8	664	Amirkhon Sadikov	Uzbekistan	32	8	674
+14	Syaqiera Mashayikh	Malaysia	32	12	663	Tarundeep Rai	India	31	9	674
+15	Chiara Rebagliati	Italy	30	11	663	Santiago Arcila	Colombia	39	8	673
+16	Elia Canales	Spain	26	11	662	Nicholas D'Amour	Virgin Islands	36	12	673
+17	Amlie Cordeau	France	28	11	661	Marcus D'Almeida	Brazil	28	7	673
+18	Mikaella Moshe	Israel	28	9	660	Dan Olaru	Moldova	36	10	671
+19	Ana Luiza Caetano	Brazil	28	8	660	Jean-Charles Valladont	France	32	10	671
+20	Ana Paula Vzquez	Mexico	30	9	659	Mauro Nespoli	Italy	33	11	670
+21	Caroline Lopez	France	28	7	659	Hugo Franco	Cuba	35	14	669
+22	Bhajan Kaur	India	25	6	659	Dauletkeldi Zhangbyrbay	Kazakhstan	34	13	668
+23	Deepika Kumari	India	28	6	658	Steve Wijler	Netherlands	32	10	668
+24	ngela Ruiz	Mexico	24	10	658	Tai Yu-hsuan	Chinese Taipei	33	11	665
+25	Veronika Marchenko	Ukraine	21	6	657	Tang Chih-chun	Chinese Taipei	29	10	665
+26	An Qixuan	China	29	13	656	Kao Wenchao	China	28	7	665
+27	Katharina Bauer	Germany	25	5	656	Alex Wise	Great Britain	29	7	664
+28	Mobina Fallah	Iran	30	15	652	Lam Dorji	Bhutan	33	9	663
+29	Lei Chien-ying	Chinese Taipei	25	4	652	Ilfat Abdullin	Kazakhstan	31	11	663
+30	Lisa Barbelin	France	21	10	652	Junya Nakanishi	Japan	28	10	663
+31	Marie Horakova	Czech Republic	26	12	651	Ziga Ravnikar	Slovenia	28	9	663
+32	Rezza Octavia	Indonesia	22	10	650	Li Zih-siang	Chinese Taipei	33	13	662
+33	Virginie Chnier	Canada	27	13	649	Pablo Acha	Spain	29	17	662
+34	Ziyodakhon Abdusattorova	Uzbekistan	22	10	649	Federico Musolesi	Italy	29	6	662
+35	Gabriela Schloesser	Netherlands	21	10	649	Takaharu Furukawa	Japan	27	7	659
+36	Ana Rendn	Colombia	21	3	649	Eric Peters	Canada	20	7	659
+37	Do Thj Anh Nguyet	Vietnam	22	5	648	Alessandro Paoli	Italy	31	10	658
+38	Catalina GNoriega	United States	20	7	648	Li Zhongyuan	China	30	13	658
+39	Yaylagul Ramazanova	Azerbaijan	23	6	647	Pravin Jadhav	India	25	8	658
+40	Li Tsai-chi	Chinese Taipei	21	7	646	Arif Dwi Pangestu	Indonesia	30	7	656
+41	Bryony Pitman	Great Britain	20	8	646	Antti Tekoniemi	Finland	26	10	656
+42	Reena Prnat	Estonia	19	5	646	Roy Dror	Israel	29	12	655
+43	Syifa Nurafifah Kamal	Indonesia	20	6	640	Jorge Enrquez	Colombia	26	13	655
+44	Laura Paeglis	Australia	19	5	640	Bruno Martnez	Mexico	21	5	653
+45	Charline Schwarz	Germany	21	6	639	Sagor Islam	Bangladesh	28	10	652
+46	Zana Pintaric	Slovenia	24	8	638	Conor Hall	Great Britain	24	6	652
+47	Madaline Amalstroale	Romania	16	2	637	Le Quoc Phong	Vietnam	23	9	652
+48	Denisa Barnkov	Slovakia	19	6	636	Mykhailo Usach	Ukraine	22	4	651
+49	Megan Havers	Great Britain	22	9	635	Fumiya Saito	Japan	28	11	650
+50	Ariana Zairi	Malaysia	10	4	633	Pit Klein	Luxembourg	22	5	650
+51	Alexandra Mrca	Moldova	22	3	631	Tom Hall	Great Britain	19	7	645
+52	Penny Healey	Great Britain	18	8	631	Damin Jajarabilla	Argentina	22	12	643
+53	Chiu Yi-ching	Chinese Taipei	22	10	628	scar Ticas	El Salvador	21	10	643
+54	Wioleta Myszor	Poland	18	4	626	Baatarkhuyagiin Otgonbold	Mongolia	21	4	643
+55	Quinty Roeffen	Netherlands	20	7	625	Carlos Rojas	Mexico	20	6	643
+56	Kirstine Danstrup Andersen	Denmark	19	8	625	Andrs Hernndez	Colombia	16	1	642
+57	Jennifer Mucino-Fernandez	United States	17	6	625	Andrs Gallardo	Chile	20	5	641
+58	Giorgia Cesarini	San Marino	14	7	625	Abdullah Yldrmis	Turkey	23	9	640
+59	Laura van der Winkel	Netherlands	16	8	623	Alexandr Yeremenko	Kazakhstan	20	2	640
+60	Nurul Fazil	Malaysia	15	2	622	Peter Boukouvalas	Australia	18	8	638
+61	Fatoumata Sylla	Guinea	16	2	619	Adam Li	Czech Republic	18	6	627
+62	Rihab Elwalid	Tunisia	11	4	593	Youssof Tolba	Egypt	15	5	624
+63	Jana Ali	Egypt	14	6	573	Wian Roux	South Africa	14	5	601
+64	Alondra Rivera	Puerto Rico	7	3	547	Israel Madaye	Chad	15	3	600

@@ -1,0 +1,66 @@
+Urban area	Congestion Cost	Peak Period Freeway Speed
+Albany-Schenectady-Troy NY	115	60
+Albuquerque NM	380	51
+Anchorage AK	20	60
+Atlanta GA	635	50
+Austin TX	550	53
+Bakersfield CA	60	59
+Baltimore MD	395	52
+Beaumont TX	105	59
+Birmingham AL	285	58
+Boulder CO	45	60
+Brownsville TX	0	60
+Buffalo-Niagara Falls NY	95	58
+Charleston SC	220	58
+Charlotte NC	410	52
+Cincinnati OH-KY	395	52
+Cleveland OH	165	56
+Colorado Springs CO	235	55
+Columbus OH	330	55
+Corpus Christi TX	50	59
+Denver CO	640	47
+El Paso TX-NM	185	55
+Eugene-Springfield OR	115	59
+Fort Myers-Cape Coral FL	105	60
+Fresno CA	215	57
+Ft. Lauderdale-Hollywood-Pompano Bch FL	520	46
+Hartford-Middletown CT	215	58
+Honolulu HI	225	54
+Indianapolis IN	385	54
+Jacksonville FL	285	58
+Kansas City MO-KS	175	58
+Laredo TX	25	60
+Las Vegas NV	345	48
+Louisville KY-IN	400	54
+Memphis TN-AR-MS	290	54
+Miami-Hialeah FL	600	45
+Milwaukee WI	285	50
+Minneapolis-St. Paul MN	495	50
+Nashville TN	395	56
+New Orleans LA	195	55
+Norfolk-Newport News-Virginia Beach VA	230	56
+Oklahoma City OK	115	58
+Omaha NE-IA	200	58
+Orlando FL	575	51
+Pensacola FL	165	60
+Phoenix AZ	525	44
+Pittsburgh PA	130	58
+Portland-Vancouver OR-WA	445	49
+Providence-Pawtucket RI-MA	365	55
+Richmond VA	195	58
+Rochester NY	75	59
+Sacramento CA	385	51
+Salem OR	130	59
+Salt Lake City UT	190	56
+San Antonio TX	380	52
+San Bernardino-Riverside CA	575	47
+San Diego CA	480	48
+San Jose CA	635	48
+Seattle-Everett WA	660	47
+Spokane WA	90	59
+St. Louis MO-IL	395	54
+Tacoma WA	280	53
+Tampa-St Petersburg-Clearwater FL	380	53
+Tucson AZ	220	57
+Tulsa OK	170	57
+W Palm Bch-Boca Raton-Delray Bch FL	385	52
