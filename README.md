@@ -4,7 +4,7 @@ An archive of the **Data and Story Library (DASL)**, a collection of real datase
 
 Data Description announced that it would cease operations and that the DASL Library would close on December 5, 2026. This archive was captured from the live site on **December 5, 2026**, so teachers and students can still reach the material.
 
-> **Status of rights.** This is an independent preservation copy. It is not affiliated with or endorsed by Data Description, Inc. or Paul Velleman. The data and stories remain the work of their original authors and sources. See [Rights and removal requests](#rights-and-removal-requests).
+**This is an independent preservation copy.** It is not affiliated with or endorsed by Data Description, Inc. or Paul Velleman. The data and stories remain the work of their original authors and sources. See [Rights and removal requests](#rights-and-removal-requests).
 
 ## What is here
 
