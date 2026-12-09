@@ -1,6 +1,6 @@
 # DASL Archive: The Data and Story Library
 
-An archive of the **Data and Story Library (DASL)**, a collection of real datasets for teaching statistics. Each dataset came with a short "story" explaining where the data came from and what questions to ask of it. DASL was developed by Paul Velleman and hosted by Data Description, Inc. at `dasl.datadescription.com`. Its roots go back to the original DASL at Carnegie Mellon's StatLib (`lib.stat.cmu.edu/DASL`).
+An archive of the **Data and Story Library (DASL aka `Dazzle`)**, a collection of real datasets for teaching statistics. Each dataset came with a short "story" explaining where the data came from and what questions to ask of it. DASL was developed by Paul Velleman and hosted by Data Description, Inc. at `dasl.datadescription.com`. Its roots go back to the original DASL at Carnegie Mellon's StatLib (`lib.stat.cmu.edu/DASL`).
 
 Data Description announced that it would cease operations and that the DASL Library would close on December 5, 2026. This archive was captured from the live site on **December 5, 2026**, so teachers and students can still reach the material.
 
@@ -75,15 +75,14 @@ burgers = pd.read_csv("datasets/3088_burgers.txt", sep="\t")
 
 ## Rights and removal requests
 
-DASL did not publish a license for its data or stories. Many datasets come from published studies, government sources, or the textbooks of De Veaux, Velleman and Bock. The stories were written by Data Description. This archive is shared for teaching and preservation, with attribution to DASL and Data Description, Inc. Please cite the original sources listed in each story file where they are given.
+DASL did not publish a license for its data or stories. Many datasets come from published studies, government sources, or the textbooks co-authored by Velleman. The stories were written by Data Description. This archive is shared for the purposes of teaching and preservation, with attribution to DASL and Data Description, Inc. Please cite the original sources listed in each story file where they are given.
 
-If you hold rights to any material here and want it changed or removed, please contact me gmail: @plocasto or open an issue.
+If you hold rights to any material here and want it changed or removed, please contact me @gmail: plocasto or open an issue.
 
 ## Citing
 
-> Velleman, P. F., and Data Description, Inc. *DASL: The Data and Story Library.* Archived copy captured December 5, 2026. [repository URL / DOI]
+> Velleman, P. F., and Data Description, Inc. *DASL: The Data and Story Library.* Archived copy captured December 5, 2026. https://github.com/pclocasto/DASL-archive.
 
 ## Acknowledgments
 
 With thanks to Paul Velleman and Data Description, Inc. for decades of DASL.
-
