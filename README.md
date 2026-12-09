@@ -6,15 +6,13 @@ Data Description announced that it would cease operations and that the DASL Libr
 
 **This is an independent preservation copy.** It is not affiliated with or endorsed by Data Description, Inc. or Paul Velleman. The data and stories remain the work of their original authors and sources. See [Rights and removal requests](#rights-and-removal-requests).
 
-## What is here
+## Contents 
 
 | | |
 |---|---|
 | Dataset pages | 702 |
 | Data files | 700 |
 | Datasets with a story | 493 |
-| Statistical methods tagged | 54 |
-| Cases per dataset | 4 to 394,519 (median 58) |
 
 ## Layout
 
@@ -30,7 +28,7 @@ Each file name starts with the dataset's **DASL download ID**, followed by the *
 ## Finding a dataset
 
 - **From an old DASL link.** A link such as `https://dasl.datadescription.com/datafile/burgers/` maps to `datasets/*_burgers.*`. You can also search the `url` column of `index.csv`.
-- **From a textbook exercise.** DASL titles follow the exercise titles in the De Veaux, Velleman and Bock textbooks. Search the `title` column of `index.csv`, or search the repository by title.
+- **From a textbook exercise.** DASL titles follow the exercise titles in Velleman textbooks. Search the `title` column of `index.csv`, or search the repository by title.
 - **By method or size.** Open `index.csv` in a spreadsheet and filter on `methods` (for example "Re-expression" or "Boxplots") or on `n_cases`.
 
 ### `index.csv` columns
